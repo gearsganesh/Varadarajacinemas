@@ -2,11 +2,11 @@
   "source": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507",
   "theatre": "Varadaraja Cinemas 4K RGB Laser Dolby Atmos, Chennai",
   "address": "190/2B, 1st Main Rd, Jothi Nagar, Chitlapakkam, Chennai, Tamil Nadu 600064, India",
-  "fetchedAt": "2026-12-01T03:28:18.772Z",
-  "dataDate": "2026-12-01",
+  "fetchedAt": "2026-12-01T21:49:27.365Z",
+  "dataDate": "2026-12-02",
   "refreshIntervalMinutes": 30,
   "nowShowingRefreshHours": 8,
-  "nowShowingRefreshedAt": "2026-12-01T03:28:18.772Z",
+  "nowShowingRefreshedAt": "2026-12-01T21:49:27.365Z",
   "movies": [
     {
       "title": "O.M: Operation Mole",
@@ -32,7 +32,7 @@
         }
       ],
       "poster": "/assets/posters/o-m-operation-mole.jpg",
-      "posterUpdatedAt": "2026-12-01T03:28:13.120Z",
+      "posterUpdatedAt": "2026-12-01T21:49:23.710Z",
       "bookingUrl": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507"
     },
     {
@@ -59,7 +59,7 @@
         }
       ],
       "poster": "/assets/posters/aot.jpg",
-      "posterUpdatedAt": "2026-12-01T03:28:14.342Z",
+      "posterUpdatedAt": "2026-12-01T21:49:23.718Z",
       "bookingUrl": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507"
     },
     {
@@ -82,7 +82,7 @@
         }
       ],
       "poster": "/assets/posters/scene.jpg",
-      "posterUpdatedAt": "2026-12-01T03:28:15.120Z",
+      "posterUpdatedAt": "2026-12-01T21:49:24.749Z",
       "bookingUrl": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507"
     },
     {
@@ -105,7 +105,7 @@
         }
       ],
       "poster": "/assets/posters/ramayana.jpg",
-      "posterUpdatedAt": "2026-12-01T03:28:15.916Z",
+      "posterUpdatedAt": "2026-12-01T21:49:25.386Z",
       "bookingUrl": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507"
     },
     {
@@ -120,7 +120,7 @@
         }
       ],
       "poster": "/assets/posters/sathyavan-savithiri.jpg",
-      "posterUpdatedAt": "2026-12-01T03:28:16.941Z",
+      "posterUpdatedAt": "2026-12-01T21:49:26.274Z",
       "bookingUrl": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507"
     },
     {
@@ -135,7 +135,7 @@
         }
       ],
       "poster": "/assets/posters/appakutty.jpg",
-      "posterUpdatedAt": "2026-12-01T03:28:18.772Z",
+      "posterUpdatedAt": "2026-12-01T21:49:27.365Z",
       "bookingUrl": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507"
     }
   ]
