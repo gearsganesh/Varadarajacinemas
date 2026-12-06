@@ -2,58 +2,12 @@
   "source": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507",
   "theatre": "Varadaraja Cinemas 4K RGB Laser Dolby Atmos, Chennai",
   "address": "190/2B, 1st Main Rd, Jothi Nagar, Chitlapakkam, Chennai, Tamil Nadu 600064, India",
-  "fetchedAt": "2026-12-06T08:28:07.230Z",
+  "fetchedAt": "2026-12-06T17:23:24.553Z",
   "dataDate": "2026-12-06",
   "refreshIntervalMinutes": 30,
   "nowShowingRefreshHours": 8,
-  "nowShowingRefreshedAt": "2026-12-06T08:28:07.230Z",
+  "nowShowingRefreshedAt": "2026-12-06T17:23:24.553Z",
   "movies": [
-    {
-      "title": "Train",
-      "rating": "UA16+",
-      "language": "Tamil",
-      "format": "2D",
-      "showtimes": [
-        {
-          "time": "2:30 PM",
-          "audi": "AUDI 1"
-        },
-        {
-          "time": "6:30 PM",
-          "audi": "AUDI 1"
-        },
-        {
-          "time": "10:20 PM",
-          "audi": "AUDI 1"
-        }
-      ],
-      "poster": "/assets/posters/train.jpg",
-      "posterUpdatedAt": "2026-12-06T08:28:01.821Z",
-      "bookingUrl": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507"
-    },
-    {
-      "title": "Makkal Kaavalan",
-      "rating": "UA16+",
-      "language": "Tamil",
-      "format": "2D",
-      "showtimes": [
-        {
-          "time": "7:20 PM",
-          "audi": "AUDI 4"
-        },
-        {
-          "time": "7:20 PM",
-          "audi": "AUDI 2"
-        },
-        {
-          "time": "10:50 PM",
-          "audi": "AUDI 2"
-        }
-      ],
-      "poster": "/assets/posters/makkal-kaavalan.jpg",
-      "posterUpdatedAt": "2026-12-06T08:28:02.710Z",
-      "bookingUrl": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507"
-    },
     {
       "title": "Mayan: Beyond the Shadows",
       "rating": "UA16+",
@@ -66,82 +20,7 @@
         }
       ],
       "poster": "/assets/posters/mayan-beyond-the-shadows.jpg",
-      "posterUpdatedAt": "2026-12-06T08:28:02.753Z",
-      "bookingUrl": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507"
-    },
-    {
-      "title": "Alias Rukmini",
-      "rating": "UA16+",
-      "language": "Telugu",
-      "format": "2D",
-      "showtimes": [
-        {
-          "time": "4:30 PM",
-          "audi": "AUDI 3"
-        }
-      ],
-      "poster": "/assets/posters/alias-rukmini.jpg",
-      "posterUpdatedAt": "2026-12-06T08:28:03.787Z",
-      "bookingUrl": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507"
-    },
-    {
-      "title": "Vrushakarma",
-      "rating": "UA16+",
-      "language": "Telugu",
-      "format": "2D",
-      "showtimes": [
-        {
-          "time": "7:40 PM",
-          "audi": "AUDI 3"
-        }
-      ],
-      "poster": "/assets/posters/vrushakarma.jpg",
-      "posterUpdatedAt": "2026-12-06T08:28:04.595Z",
-      "bookingUrl": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507"
-    },
-    {
-      "title": "Hello Kadhal",
-      "rating": "UA16+",
-      "language": "Tamil",
-      "format": "2D",
-      "showtimes": [
-        {
-          "time": "4:10 PM",
-          "audi": "AUDI 2"
-        }
-      ],
-      "poster": "/assets/posters/hello-kadhal.jpg",
-      "posterUpdatedAt": "2026-12-06T08:28:05.338Z",
-      "bookingUrl": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507"
-    },
-    {
-      "title": "AOT",
-      "rating": "UA13+",
-      "language": "Tamil",
-      "format": "2D",
-      "showtimes": [
-        {
-          "time": "3:10 PM",
-          "audi": "AUDI 4"
-        }
-      ],
-      "poster": "/assets/posters/aot.jpg",
-      "posterUpdatedAt": "2026-12-06T08:28:05.357Z",
-      "bookingUrl": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507"
-    },
-    {
-      "title": "Maatrubhumi: May War Rest in Peace",
-      "rating": "UA16+",
-      "language": "Hindi",
-      "format": "2D",
-      "showtimes": [
-        {
-          "time": "10:50 PM",
-          "audi": "AUDI 4"
-        }
-      ],
-      "poster": "/assets/posters/maatrubhumi-may-war-rest-in-peace.jpg",
-      "posterUpdatedAt": "2026-12-06T08:28:07.229Z",
+      "posterUpdatedAt": "2026-12-06T17:23:24.553Z",
       "bookingUrl": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507"
     }
   ]
