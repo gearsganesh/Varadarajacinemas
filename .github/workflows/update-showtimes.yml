@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
     paths:
-      - 'site-v2.html'
+      - 'index.html'
       - 'scripts/update-showtimes.mjs'
       - '.github/workflows/update-showtimes.yml'
   schedule:

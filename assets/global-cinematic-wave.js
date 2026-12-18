@@ -30,7 +30,7 @@
   window.__varadharajaGoldCanvas = createdCanvas;
 
   const canvas = window.__varadharajaGoldCanvas || document.getElementById("varadharaja-gold-wave-canvas");
-  const ctx = canvas.getContext("2d", { alpha: true });
+  let ctx = null; // created only if WebGL is unavailable (a 2D context would block WebGL)
 
   let W = innerWidth, H = innerHeight;
   let dpr = Math.min(devicePixelRatio || 1, 1.5);
@@ -50,7 +50,7 @@
     canvas.height = Math.floor(H*dpr);
     canvas.style.width = W+"px";
     canvas.style.height = H+"px";
-    ctx.setTransform(dpr,0,0,dpr,0,0);
+    if(ctx) ctx.setTransform(dpr,0,0,dpr,0,0);
   }
   resizeCanvas();
   addEventListener("resize", resizeCanvas, {passive:true});
@@ -220,9 +220,17 @@
       const geo=new THREE.BufferGeometry();
       geo.setAttribute("position",new THREE.BufferAttribute(positions,3));
 
+      // soft round sprite so points render as glowing dots, not squares
+      const dotCanvas=document.createElement("canvas");dotCanvas.width=dotCanvas.height=64;
+      const dc=dotCanvas.getContext("2d"),dg0=dc.createRadialGradient(32,32,0,32,32,32);
+      dg0.addColorStop(0,"rgba(255,255,255,1)");dg0.addColorStop(.35,"rgba(255,255,255,.85)");dg0.addColorStop(1,"rgba(255,255,255,0)");
+      dc.fillStyle=dg0;dc.fillRect(0,0,64,64);
+      const dotTex=new THREE.CanvasTexture(dotCanvas);
+
       const mat=new THREE.PointsMaterial({
+        map:dotTex,alphaTest:.01,
         color:0xd7a968,
-        size:isMobile?.095:.075,
+        size:isMobile?.13:.11,
         transparent:true,opacity:.78,
         depthWrite:false,
         blending:THREE.AdditiveBlending,
@@ -243,6 +251,7 @@
       const dg=new THREE.BufferGeometry();
       dg.setAttribute("position",new THREE.BufferAttribute(dustPos,3));
       const dm=new THREE.PointsMaterial({
+        map:dotTex,
         color:0x9c7a4b,size:isMobile?.04:.048,
         transparent:true,opacity:.34,depthWrite:false,
         blending:THREE.AdditiveBlending
@@ -354,6 +363,9 @@
     }catch(error){
       console.warn("Three.js background unavailable, using Canvas fallback:",error);
       canvas.style.display="block";
+      ctx = canvas.getContext("2d", { alpha: true });
+      if(!ctx) return;
+      resizeCanvas();
       requestAnimationFrame(drawFallback);
     }
   }

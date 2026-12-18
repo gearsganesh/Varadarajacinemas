@@ -3,6 +3,10 @@
 Client-demo website for Varadharaja Cinemas, Chitlapakkam, Chennai.
 
 ## Current build
+- `index.html` is the whole site (no iframe); styles in `assets/app.css`, behaviour in `assets/app.js`
+- Live schedule from `/api/showtimes` (falls back to `/showtimes.json`), grouped by film with language/time filters, past-show hiding, next-show countdown, a per-audi timeline view and a film details dialog
+- WebGL gold particle background (`assets/global-cinematic-wave.js`) with a 2D canvas fallback
+- `site.html` / `site-v2.html` now redirect to `/`
 - Premium dark/gold cinema design
 - Logo-only responsive navigation
 - Now Showing / showtime cards

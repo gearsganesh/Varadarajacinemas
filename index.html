@@ -3,48 +3,269 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Varadharaja Cinemas</title>
+<title>Varadharaja Cinemas · 4K RGB Laser · Dolby Atmos · Chitlapakkam, Chennai</title>
+<meta name="description" content="Varadharaja Cinemas, Chitlapakkam, Chennai. Four screens with 4K RGB laser projection and Dolby Atmos sound. Live showtimes, the Abinta food brand and directions.">
+<meta name="theme-color" content="#070707">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Varadharaja Cinemas: Where Every Movie Feels Bigger">
+<meta property="og:description" content="4K RGB Laser · Dolby Atmos · 4 Screens · Chitlapakkam, Chennai. Live showtimes, updated every 30 minutes.">
+<meta property="og:image" content="/assets/varadharaja-header-logo.png">
 <link rel="icon" type="image/svg+xml" href="assets/varadharaja-logo.svg">
-<style>html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#070707}.site{position:fixed;inset:0;width:100%;height:100%;border:0}</style>
-</head>
-<body>
-<iframe class="site" src="site-v2.html" title="Varadharaja Cinemas" onload="initSite(this)"></iframe>
-<script>
-const MAP_LAT='12.937873',MAP_LNG='80.138946';
-function initSite(frame){
-  try{
-    const doc=frame.contentDocument;if(!doc)return;
-    const style=doc.createElement('style');
-    style.textContent=`
-      html,body{background:transparent!important;overflow-x:hidden!important}
-      body{isolation:isolate}
-      .nav{z-index:30!important;flex-wrap:nowrap!important}
-      .nav .logo{flex:0 0 auto!important}
-      .map{padding:0!important;overflow:hidden!important;min-height:320px!important}
-      .map iframe{display:block;width:100%;height:100%;min-height:320px;border:0}
-      @media(max-width:760px){
-        #varadharaja-gold-wave-canvas{transform:scale(1.48)!important;transform-origin:50% 50%!important}
-        .nav{height:74px!important;padding:0 12px!important;display:flex!important;align-items:center!important;justify-content:space-between!important;gap:8px!important;flex-wrap:nowrap!important}
-        .nav>a{flex:1 1 auto!important;min-width:0!important;display:flex!important;align-items:center!important;overflow:hidden!important}
-        .nav .logo{width:180px!important;height:40px!important;max-width:180px!important;max-height:40px!important;object-fit:contain!important;object-position:left center!important}
-        .links{display:none!important}
-        .nav>div:last-child{display:flex!important;flex:0 0 auto!important;width:auto!important;min-width:0!important;align-items:center!important;justify-content:flex-end!important;gap:8px!important;margin:0!important;padding:0!important}
-        .book{display:inline-flex!important;box-sizing:border-box!important;flex:0 0 108px!important;width:108px!important;min-width:108px!important;max-width:108px!important;height:44px!important;padding:0!important;align-items:center!important;justify-content:center!important;text-align:center!important;font-size:12px!important;line-height:1!important;white-space:nowrap!important;word-break:keep-all!important;overflow:hidden!important}
-        .mobile{display:inline-flex!important;box-sizing:border-box!important;flex:0 0 34px!important;width:34px!important;min-width:34px!important;height:34px!important;padding:0!important;align-items:center!important;justify-content:center!important;font-size:27px!important;line-height:1!important}
-      }
-      @media(max-width:380px){
-        #varadharaja-gold-wave-canvas{transform:scale(1.55)!important}
-        .nav{padding:0 9px!important;gap:5px!important}
-        .nav .logo{width:158px!important;max-width:158px!important;max-height:36px!important}
-        .nav>div:last-child{gap:5px!important}
-        .book{flex-basis:101px!important;width:101px!important;min-width:101px!important;max-width:101px!important;font-size:11px!important}
-      }
-    `;
-    doc.head.appendChild(style);
-    const map=doc.querySelector('#contact .map');
-    if(map)map.innerHTML='<iframe src="https://www.google.com/maps?q='+MAP_LAT+','+MAP_LNG+'&z=17&output=embed" title="Varadharaja Cinemas location map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>';
-  }catch(e){console.error(e)}
-}
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MovieTheater","name":"Varadharaja Cinemas","screenCount":4,"telephone":"+91 44 2223 1290","address":{"@type":"PostalAddress","streetAddress":"190/2B, 1st Main Road, Jothi Nagar","addressLocality":"Chitlapakkam, Chennai","postalCode":"600064","addressRegion":"Tamil Nadu","addressCountry":"IN"},"geo":{"@type":"GeoCoordinates","latitude":12.937873,"longitude":80.138946},"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.3","reviewCount":"15000"}}
 </script>
+</head>
+<body class="is-loading">
+
+<div class="intro" aria-hidden="true">
+  <div class="intro-ring"></div>
+  <img src="assets/varadharaja-header-logo.png" alt="" class="intro-logo">
+  <div class="intro-bar"><i></i></div>
+</div>
+
+<div class="progress" aria-hidden="true"><i></i></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor-glow" aria-hidden="true"></div>
+
+<a class="skip" href="#movies">Skip to showtimes</a>
+
+<nav class="nav" id="nav" aria-label="Primary">
+  <a href="#top" class="brand" aria-label="Varadharaja Cinemas home">
+    <img class="logo" src="assets/varadharaja-header-logo.png" onerror="this.onerror=null;this.src='assets/varadharaja-cinemas-logo-full.svg'" alt="Varadharaja Cinemas" width="270" height="54">
+  </a>
+  <div class="links" id="links">
+    <a href="#movies" data-spy="movies">Movies</a>
+    <a href="#experience" data-spy="experience">Experience</a>
+    <a href="#screens" data-spy="screens">Screens</a>
+    <a href="#story" data-spy="story">Our Story</a>
+    <a href="#abinta" data-spy="abinta">Abinta</a>
+    <a href="#reviews" data-spy="reviews">Reviews</a>
+    <a href="#contact" data-spy="contact">Contact</a>
+    <span class="links-indicator" aria-hidden="true"></span>
+  </div>
+  <div class="nav-actions">
+    <a class="book magnetic" href="https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507" target="_blank" rel="noopener"><span>Book Tickets</span></a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><i></i><i></i><i></i></button>
+  </div>
+</nav>
+
+<div class="drawer" id="drawer" aria-hidden="true">
+  <div class="drawer-inner">
+    <a href="#movies"><small>01</small>Movies</a>
+    <a href="#experience"><small>02</small>Experience</a>
+    <a href="#screens"><small>03</small>Screens</a>
+    <a href="#story"><small>04</small>Our Story</a>
+    <a href="#abinta"><small>05</small>Abinta</a>
+    <a href="#reviews"><small>06</small>Reviews</a>
+    <a href="#contact"><small>07</small>Contact</a>
+    <div class="drawer-foot">190/2B, 1st Main Road, Chitlapakkam · <a href="tel:+914422231290">044 2223 1290</a></div>
+  </div>
+</div>
+
+<main class="site-content" id="top">
+
+<header class="hero">
+  <div class="hero-content">
+    <div class="chip reveal"><span class="pulse"></span><span id="hero-status">Live schedule loading…</span></div>
+    <h1 class="reveal" data-delay="1">
+      <span class="line">Where Every</span>
+      <span class="line"><em class="shine">Movie</em> Feels Bigger.</span>
+    </h1>
+    <p class="reveal" data-delay="2">A modern neighbourhood cinema in Chitlapakkam, with 4K RGB laser pictures, Dolby Atmos sound, comfortable seats and four screens.</p>
+    <div class="actions reveal" data-delay="3">
+      <a class="primary magnetic" href="#movies"><span>View Showtimes</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn magnetic" href="#experience"><span>Explore Experience</span></a>
+    </div>
+    <div class="next-show reveal" data-delay="4" id="next-show" role="button" tabindex="0" aria-label="Next show details" hidden>
+      <div class="ns-label">Next show</div>
+      <div class="ns-body"><b id="ns-title">—</b><span id="ns-meta"></span></div>
+      <div class="ns-count" id="ns-count" aria-live="off">--:--</div>
+    </div>
+  </div>
+  <div class="hero-poster-stack" id="hero-stack" aria-hidden="true"></div>
+  <a href="#movies" class="scroll-cue" aria-label="Scroll to movies"><i></i></a>
+</header>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"><span>4K RGB LASER</span><span>DOLBY ATMOS</span><span>4 SCREENS</span><span>SINCE 1979</span><span>CHITLAPAKKAM · CHENNAI</span></div></div>
+
+<section class="section">
+  <div class="stats">
+    <div class="stat reveal"><b><span>4K</span> RGB</b><span>Laser Projection</span></div>
+    <div class="stat reveal" data-delay="1"><b>Dolby Atmos</b><span>Immersive Sound</span></div>
+    <div class="stat reveal" data-delay="2"><b data-count="4">0</b><span>Screens</span></div>
+    <div class="stat reveal" data-delay="3"><b><span data-count="4.3" data-dec="1">0</span> ★</b><span><span data-count="15000">0</span>+ Reviews</span></div>
+  </div>
+</section>
+
+<section class="section" id="movies">
+  <div class="head">
+    <div>
+      <div class="eyebrow reveal">On the Big Screen</div>
+      <h2 class="reveal" data-delay="1">Now Showing</h2>
+      <div class="sub reveal" data-delay="2" id="schedule-date">Live cinema schedule</div>
+    </div>
+    <div class="view-toggle reveal" role="tablist" aria-label="Schedule view">
+      <button role="tab" aria-selected="true" data-view="cards">Films</button>
+      <button role="tab" aria-selected="false" data-view="timeline">Timeline</button>
+      <span class="vt-pill" aria-hidden="true"></span>
+    </div>
+  </div>
+
+  <div class="filters reveal" id="filters" aria-label="Filter showtimes">
+    <div class="filter-group" data-filter="lang"><button class="fchip active" data-value="all">All languages</button></div>
+    <div class="filter-group" data-filter="slot">
+      <button class="fchip active" data-value="all">Any time</button>
+      <button class="fchip" data-value="morning">Morning</button>
+      <button class="fchip" data-value="afternoon">Afternoon</button>
+      <button class="fchip" data-value="evening">Evening</button>
+      <button class="fchip" data-value="night">Late night</button>
+    </div>
+    <label class="toggle"><input type="checkbox" id="hide-past" checked><span></span>Hide past shows</label>
+  </div>
+
+  <div class="movie-grid" id="movie-grid" aria-live="polite">
+    <div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div>
+  </div>
+  <div class="timeline" id="timeline" hidden></div>
+</section>
+
+<section class="section" id="experience">
+  <div class="head"><div><div class="eyebrow reveal">The Experience</div><h2 class="reveal" data-delay="1">More Than a Movie</h2></div></div>
+  <div class="featuregrid">
+    <article class="feature laser spot reveal">
+      <div class="feature-fx" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="eyebrow">4K RGB Laser</div>
+      <h3>Brighter. Sharper. More Cinematic.</h3>
+      <p>RGB laser projection that puts more detail, brightness and colour on the big screen.</p>
+    </article>
+    <article class="feature gold atmos spot reveal" data-delay="1">
+      <div class="feature-fx eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="eyebrow">Dolby Atmos</div>
+      <h3>Hear Every Moment.</h3>
+      <p>Sound that surrounds the audience and pulls the story into the room.</p>
+    </article>
+  </div>
+</section>
+
+<section class="section" id="screens">
+  <div class="head"><div><div class="eyebrow reveal">Our Auditoriums</div><h2 class="reveal" data-delay="1">The Screens</h2></div></div>
+  <div class="screens">
+    <article class="card screen spot tilt reveal"><b>SCREEN 01</b><h3>Premium</h3><ul><li>4K RGB Laser</li><li>Dolby Atmos</li><li>Premium seating</li></ul><div class="screen-live" data-audi="1"></div></article>
+    <article class="card screen spot tilt reveal" data-delay="1"><b>SCREEN 02</b><h3>Classic</h3><ul><li>Digital projection</li><li>Immersive audio</li><li>Comfort seating</li></ul><div class="screen-live" data-audi="2"></div></article>
+    <article class="card screen spot tilt reveal" data-delay="2"><b>SCREEN 03</b><h3>Premium</h3><ul><li>4K RGB Laser</li><li>Dolby Atmos</li><li>Premium seating</li></ul><div class="screen-live" data-audi="3"></div></article>
+    <article class="card screen spot tilt reveal" data-delay="3"><b>SCREEN 04</b><h3>Family</h3><ul><li>Digital projection</li><li>Immersive audio</li><li>Comfort seating</li></ul><div class="screen-live" data-audi="4"></div></article>
+  </div>
+</section>
+
+<section class="section" id="story">
+  <div class="head"><div><div class="eyebrow reveal">The Varadharaja Story</div><h2 class="reveal" data-delay="1">From Theatre to Multiplex</h2><div class="sub reveal" data-delay="2">A Chennai cinema story, now carried forward into four screens.</div></div></div>
+  <div class="story">
+    <div class="story-line" aria-hidden="true"><i></i></div>
+    <article class="story-item reveal">
+      <div class="story-year">1979</div>
+      <div class="feature spot"><div class="eyebrow">Since 1979</div><h3>A Cinema Legacy in Chennai</h3><p>Varadharaja's cinema journey began in 1979, building a neighbourhood identity around the simple pleasure of coming together for a film. That legacy continues today in Chitlapakkam, where the name people know now comes with a more modern way to watch, listen and enjoy the big screen.</p></div>
+    </article>
+    <article class="story-item reveal" data-delay="1">
+      <div class="story-year">Today</div>
+      <div class="feature gold spot"><div class="eyebrow">The New Varadharaja</div><h3>Four Screens. One Destination.</h3><p>The new Varadharaja brings four screens under one roof, built around sharper 4K RGB laser pictures, Dolby Atmos sound and comfortable seating. Whether it's a family outing, a weekend blockbuster or a late-night show, the idea stays the same: the cinema itself is part of the experience.</p></div>
+    </article>
+  </div>
+</section>
+
+<section class="section" id="abinta">
+  <div class="head">
+    <div><div class="eyebrow reveal">At Varadharaja</div><h2 class="reveal" data-delay="1">Meet Abinta</h2><div class="sub reveal" data-delay="2">Love for Goodfood, right at the cinema.</div></div>
+    <a class="btn magnetic reveal" href="https://www.zomato.com/chennai/abinta-by-varadaraja-cinemas-chromepet" target="_blank" rel="noopener"><span>Order Online →</span></a>
+  </div>
+  <div class="abinta reveal">
+    <div class="abinta-brand">
+      <img src="assets/abinta-logo.svg" class="abinta-logo" alt="Abinta" width="180" height="180" loading="lazy">
+      <div class="eyebrow">Abinta by Varadharaja Cinemas</div>
+      <h3>Good food deserves its own spotlight.</h3>
+      <p>Abinta is the food brand of Varadharaja Cinemas. Its menu covers pizzas, burgers, wraps, rice bowls, pasta, sandwiches, starters, snacks, desserts and drinks.</p>
+      <a class="primary dark magnetic" href="https://www.zomato.com/chennai/abinta-by-varadaraja-cinemas-chromepet" target="_blank" rel="noopener"><span>Explore Menu</span></a>
+    </div>
+    <div class="abinta-menu">
+      <div class="eyebrow">A Little of Everything</div>
+      <div class="menu-grid">
+        <div><i>🍕</i><b>Pizza</b><span>Veg · Paneer · Chicken</span></div>
+        <div><i>🍔</i><b>Burgers</b><span>Fried Chicken &amp; more</span></div>
+        <div><i>🌯</i><b>Wraps</b><span>Tikka · Pesto · Falafel</span></div>
+        <div><i>🍝</i><b>Pasta</b><span>White · Pink · Red Sauce</span></div>
+        <div><i>🍚</i><b>Rice Bowls</b><span>Creamy · Peri Peri</span></div>
+        <div><i>🥪</i><b>Sandwiches</b><span>Veg · Paneer · Chicken</span></div>
+        <div><i>🍗</i><b>Starters</b><span>Honey Chilli · Peri Peri</span></div>
+        <div><i>🍰</i><b>Desserts</b><span>Cheesecake · Tiramisu · Brownie</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="reviews">
+  <div class="head"><div><div class="eyebrow reveal">From Our Audience</div><h2 class="reveal" data-delay="1">What People Say</h2></div></div>
+  <div class="reviews">
+    <div class="card rating-card spot reveal">
+      <div class="eyebrow">Public Rating</div>
+      <div class="rating-ring">
+        <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52" class="track"/><circle cx="60" cy="60" r="52" class="bar" style="--p:.86"/></svg>
+        <div class="rating"><span data-count="4.3" data-dec="1">0</span><small>★</small></div>
+      </div>
+      <p>From more than 15,000 public reviews across current listings.</p>
+    </div>
+    <div class="review-stack">
+      <blockquote class="review spot reveal" data-delay="1"><div class="stars">★★★★★</div><p>A very good neighbourhood theatre with a great overall movie experience.</p></blockquote>
+      <blockquote class="review spot reveal" data-delay="2"><div class="stars">★★★★★</div><p>Good screen, sound and comfortable atmosphere.</p></blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <div class="head"><div><div class="eyebrow reveal">Come Visit Us</div><h2 class="reveal" data-delay="1">Find Varadharaja</h2></div></div>
+  <div class="location">
+    <div class="map reveal" id="map" data-lat="12.937873" data-lng="80.138946">
+      <div class="map-placeholder"><span class="radar"></span>Loading map…</div>
+    </div>
+    <div class="address spot reveal" data-delay="1">
+      <div class="eyebrow">Chitlapakkam • Chennai</div>
+      <h3>Varadharaja Cinemas</h3>
+      <p>190/2B, 1st Main Road<br>Jothi Nagar, Chitlapakkam<br>Chennai – 600064</p>
+      <p><a class="tel" href="tel:+914422231290">☎ 044 2223 1290</a></p>
+      <div class="actions">
+        <a class="primary magnetic" href="https://www.google.com/maps/dir/?api=1&amp;destination=12.937873,80.138946" target="_blank" rel="noopener"><span>Get Directions</span></a>
+        <button class="btn magnetic" id="copy-address" type="button"><span>Copy Address</span></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div><b>VARADHARAJA CINEMAS</b><br>Where Every Movie Feels Bigger.</div>
+  <nav aria-label="Footer"><a href="#movies">Movies</a> · <a href="#experience">Experience</a> · <a href="#screens">Screens</a> · <a href="#abinta">Abinta</a> · <a href="#reviews">Reviews</a> · <a href="#contact">Contact</a></nav>
+  <div>© <span id="year">2026</span> Varadharaja Cinemas</div>
+</footer>
+</main>
+
+<dialog class="modal" id="movie-modal" aria-labelledby="modal-title">
+  <div class="modal-card">
+    <button class="modal-close" type="button" aria-label="Close" data-close>×</button>
+    <div class="modal-poster" id="modal-poster"></div>
+    <div class="modal-body">
+      <small id="modal-meta"></small>
+      <h3 id="modal-title"></h3>
+      <div id="modal-shows"></div>
+      <a class="primary magnetic" id="modal-book" target="_blank" rel="noopener"><span>Book on TicketNew</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<a class="fab magnetic" href="https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507" target="_blank" rel="noopener" aria-label="Book tickets">🎟</a>
+
+<script src="assets/app.js" defer></script>
+<script type="module" src="assets/global-cinematic-wave.js"></script>
 </body>
 </html>
