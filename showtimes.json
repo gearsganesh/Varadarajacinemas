@@ -2,167 +2,2344 @@
   "source": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507",
   "theatre": "Varadaraja Cinemas 4K RGB Laser Dolby Atmos, Chennai",
   "address": "190/2B, 1st Main Rd, Jothi Nagar, Chitlapakkam, Chennai, Tamil Nadu 600064, India",
-  "fetchedAt": "2026-12-18T01:53:54.340Z",
+  "sourceMode": "ticketnew-data",
+  "fetchedAt": "2026-12-18T06:18:25.399Z",
   "dataDate": "2026-12-18",
   "refreshIntervalMinutes": 30,
-  "nowShowingRefreshHours": 8,
-  "nowShowingRefreshedAt": "2026-12-17T18:47:39.894Z",
+  "days": [
+    {
+      "date": "2026-12-18",
+      "movies": [
+        {
+          "title": "Avengers: Doomsday",
+          "contentId": 176735,
+          "slug": "avengers-doomsday",
+          "rating": "UA13+",
+          "language": "Tamil",
+          "format": "3D",
+          "showtimes": [
+            {
+              "time": "1:10 PM",
+              "startsAt": "2026-12-18T07:40:00.000Z",
+              "audi": "AUDI 1",
+              "status": "filling",
+              "seatsAvailable": 100,
+              "seatsTotal": 532,
+              "prices": [
+                180
+              ],
+              "classes": [
+                {
+                  "label": "LOUNGE",
+                  "price": 180,
+                  "available": 2,
+                  "total": 16
+                },
+                {
+                  "label": "ELITE",
+                  "price": 180,
+                  "available": 0,
+                  "total": 207
+                },
+                {
+                  "label": "ECONOMY",
+                  "price": 180,
+                  "available": 67,
+                  "total": 67
+                }
+              ],
+              "subtitle": null,
+              "bookingUrl": "https://ticketnew.com/movies/seat-layout/chjp5dfqh1?encsessionid=1037507-35478__1797579600__12__12884-obep4e-chjp5dfqh1&fromdate=2026-12-18&freeseating=false&fromsessions=true&type=CINEMAS"
+            }
+          ],
+          "poster": "/assets/posters/avengers-doomsday.jpg"
+        },
+        {
+          "title": "Avengers: Doomsday",
+          "contentId": 176735,
+          "slug": "avengers-doomsday",
+          "rating": "UA13+",
+          "language": "Tamil",
+          "format": "2D",
+          "showtimes": [
+            {
+              "time": "4:30 PM",
+              "startsAt": "2026-12-18T11:00:00.000Z",
+              "audi": "AUDI 4",
+              "status": "available",
+              "seatsAvailable": 40,
+              "seatsTotal": 96,
+              "prices": [
+                180
+              ],
+              "classes": [
+                {
+                  "label": "LOUNGE",
+                  "price": 180,
+                  "available": 40,
+                  "total": 96
+                }
+              ],
+              "subtitle": null,
+              "bookingUrl": "https://ticketnew.com/movies/seat-layout/chjp5dfqh1?encsessionid=1037507-35477__1797591600__15__12969-ob8u0r-chjp5dfqh1&fromdate=2026-12-18&freeseating=false&fromsessions=true&type=CINEMAS"
+            },
+            {
+              "time": "8:00 PM",
+              "startsAt": "2026-12-18T14:30:00.000Z",
+              "audi": "AUDI 4",
+              "status": "filling",
+              "seatsAvailable": 38,
+              "seatsTotal": 96,
+              "prices": [
+                180
+              ],
+              "classes": [
+                {
+                  "label": "LOUNGE",
+                  "price": 180,
+                  "available": 38,
+                  "total": 96
+                }
+              ],
+              "subtitle": null,
+              "bookingUrl": "https://ticketnew.com/movies/seat-layout/chjp5dfqh1?encsessionid=1037507-35477__1797604200__15__12970-ob8u0r-chjp5dfqh1&fromdate=2026-12-18&freeseating=false&fromsessions=true&type=CINEMAS"
+            },
+            {
+              "time": "11:55 PM",
+              "startsAt": "2026-12-18T18:25:00.000Z",
+              "audi": "AUDI 1",
+              "status": "filling",
+              "seatsAvailable": 103,
+              "seatsTotal": 532,
+              "prices": [
+                180
+              ],
+              "classes": [
+                {
+                  "label": "LOUNGE",
+                  "price": 180,
+                  "available": 4,
+                  "total": 16
+                },
+                {
+                  "label": "ELITE",
+                  "price": 180,
+                  "available": 0,
+                  "total": 207
+                },
+                {
+                  "label": "ECONOMY",
+                  "price": 180,
+                  "available": 65,
+                  "total": 67
+                }
+              ],
+              "subtitle": null,
+              "bookingUrl": "https://ticketnew.com/movies/seat-layout/chjp5dfqh1?encsessionid=1037507-35477__1797618300__12__12887-ob8u0r-chjp5dfqh1&fromdate=2026-12-18&freeseating=false&fromsessions=true&type=CINEMAS"
+            }
+          ],
+          "poster": "/assets/posters/avengers-doomsday.jpg"
+        },
+        {
+          "title": "Avengers: Doomsday",
+          "contentId": 176735,
+          "slug": "avengers-doomsday",
+          "rating": "UA13+",
+          "language": "English",
+          "format": "2D",
+          "showtimes": [
+            {
+              "time": "4:45 PM",
+              "startsAt": "2026-12-18T11:15:00.000Z",
+              "audi": "AUDI 1",
+              "status": "filling",
+              "seatsAvailable": 122,
+              "seatsTotal": 532,
+              "prices": [
+                180
+              ],
+              "classes": [
+                {
+                  "label": "LOUNGE",
+                  "price": 180,
+                  "available": 8,
+                  "total": 16
+                },
+                {
+                  "label": "ELITE",
+                  "price": 180,
+                  "available": 18,
+                  "total": 207
+                },
+                {
+                  "label": "ECONOMY",
+                  "price": 180,
+                  "available": 67,
+                  "total": 67
+                }
+              ],
+              "subtitle": null,
+              "bookingUrl": "https://ticketnew.com/movies/seat-layout/mm5dpqtqjz?encsessionid=1037507-35475__1797592500__12__12885-ob66kn-mm5dpqtqjz&fromdate=2026-12-18&freeseating=false&fromsessions=true&type=CINEMAS"
+            },
+            {
+              "time": "11:45 PM",
+              "startsAt": "2026-12-18T18:15:00.000Z",
+              "audi": "AUDI 2",
+              "status": "available",
+              "seatsAvailable": 183,
+              "seatsTotal": 254,
+              "prices": [
+                180
+              ],
+              "classes": [
+                {
+                  "label": "ELITE",
+                  "price": 180,
+                  "available": 183,
+                  "total": 254
+                }
+              ],
+              "subtitle": null,
+              "bookingUrl": "https://ticketnew.com/movies/seat-layout/mm5dpqtqjz?encsessionid=1037507-35475__1797617700__13__12973-ob66kn-mm5dpqtqjz&fromdate=2026-12-18&freeseating=false&fromsessions=true&type=CINEMAS"
+            }
+          ],
+          "poster": "/assets/posters/avengers-doomsday.jpg"
+        },
+        {
+          "title": "Avengers: Doomsday",
+          "contentId": 176735,
+          "slug": "avengers-doomsday",
+          "rating": "UA13+",
+          "language": "English",
+          "format": "3D",
+          "showtimes": [
+            {
+              "time": "8:20 PM",
+              "startsAt": "2026-12-18T14:50:00.000Z",
+              "audi": "AUDI 1",
+              "status": "filling",
+              "seatsAvailable": 58,
+              "seatsTotal": 532,
+              "prices": [
+                180
+              ],
+              "classes": [
+                {
+                  "label": "LOUNGE",
+                  "price": 180,
+                  "available": 0,
+                  "total": 16
+                },
+                {
+                  "label": "ELITE",
+                  "price": 180,
+                  "available": 0,
+                  "total": 207
+                },
+                {
+                  "label": "ECONOMY",
+                  "price": 180,
+                  "available": 58,
+                  "total": 67
+                }
+              ],
+              "subtitle": "ENG",
+              "bookingUrl": "https://ticketnew.com/movies/seat-layout/mm5dpqtqjz?encsessionid=1037507-35476__1797605400__12__12886-obbyle-mm5dpqtqjz&fromdate=2026-12-18&freeseating=false&fromsessions=true&type=CINEMAS"
+            }
+          ],
+          "poster": "/assets/posters/avengers-doomsday.jpg"
+        },
+        {
+          "title": "Love Bite",
+          "contentId": 222683,
+          "slug": "love-bite",
+          "rating": "UA16+",
+          "language": "Tamil",
+          "format": "2D",
+          "showtimes": [
+            {
+              "time": "1:30 PM",
+              "startsAt": "2026-12-18T08:00:00.000Z",
+              "audi": "AUDI 2",
+              "status": "filling",
+              "seatsAvailable": 101,
+              "seatsTotal": 254,
+              "prices": [
+                130
+              ],
+              "classes": [
+                {
+                  "label": "ELITE",
+                  "price": 130,
+                  "available": 101,
+                  "total": 254
+                }
+              ],
+              "subtitle": "ENG",
+              "bookingUrl": "https://ticketnew.com/movies/seat-layout/yvn1iz1msc4?encsessionid=1037507-35671__1797580800__13__12956-obfht2-yvn1iz1msc4&fromdate=2026-12-18&freeseating=false&fromsessions=true&type=CINEMAS"
+            },
+            {
+              "time": "5:00 PM",
+              "startsAt": "2026-12-18T11:30:00.000Z",
+              "audi": "AUDI 2",
+              "status": "filling",
+              "seatsAvailable": 101,
+              "seatsTotal": 254,
+              "prices": [
+                130
+              ],
+              "classes": [
+                {
+                  "label": "ELITE",
+                  "price": 130,
+                  "available": 101,
+                  "total": 254
+                }
+              ],
+              "subtitle": "ENG",
+              "bookingUrl": "https://ticketnew.com/movies/seat-layout/yvn1iz1msc4?encsessionid=1037507-35671__1797593400__13__12957-obfht2-yvn1iz1msc4&fromdate=2026-12-18&freeseating=false&fromsessions=true&type=CINEMAS"
+            },
+            {
+              "time": "8:30 PM",
+              "startsAt": "2026-12-18T15:00:00.000Z",
+              "audi": "AUDI 2",
+              "status": "filling",
+              "seatsAvailable": 100,
+              "seatsTotal": 254,
+              "prices": [
+                130
+              ],
+              "classes": [
+                {
+                  "label": "ELITE",
+                  "price": 130,
+                  "available": 100,
+                  "total": 254
+                }
+              ],
+              "subtitle": "ENG",
+              "bookingUrl": "https://ticketnew.com/movies/seat-layout/yvn1iz1msc4?encsessionid=1037507-35671__1797606000__13__12958-obfht2-yvn1iz1msc4&fromdate=2026-12-18&freeseating=false&fromsessions=true&type=CINEMAS"
+            },
+            {
+              "time": "11:30 PM",
+              "startsAt": "2026-12-18T18:00:00.000Z",
+              "audi": "AUDI 4",
+              "status": "available",
+              "seatsAvailable": 56,
+              "seatsTotal": 96,
+              "prices": [
+                180
+              ],
+              "classes": [
+                {
+                  "label": "LOUNGE",
+                  "price": 180,
+                  "available": 56,
+                  "total": 96
+                }
+              ],
+              "subtitle": "ENG",
+              "bookingUrl": "https://ticketnew.com/movies/seat-layout/yvn1iz1msc4?encsessionid=1037507-35671__1797616800__15__12971-obfht2-yvn1iz1msc4&fromdate=2026-12-18&freeseating=false&fromsessions=true&type=CINEMAS"
+            }
+          ],
+          "poster": "/assets/posters/love-bite.jpg"
+        },
+        {
+          "title": "Dune: Part Three",
+          "contentId": 207332,
+          "slug": "dune-part-three",
+          "rating": "UA16+",
+          "language": "English",
+          "format": "2D",
+          "showtimes": [
+            {
+              "time": "4:20 PM",
+              "startsAt": "2026-12-18T10:50:00.000Z",
+              "audi": "AUDI 3",
+              "status": "available",
+              "seatsAvailable": 97,
+              "seatsTotal": 140,
+              "prices": [
+                130
+              ],
+              "classes": [
+                {
+                  "label": "ELITE",
+                  "price": 130,
+                  "available": 97,
+                  "total": 140
+                }
+              ],
+              "subtitle": "ENG",
+              "bookingUrl": "https://ticketnew.com/movies/seat-layout/6qgsw71c3s?encsessionid=1037507-35483__1797591000__14__12961-ob673r-6qgsw71c3s&fromdate=2026-12-18&freeseating=false&fromsessions=true&type=CINEMAS"
+            },
+            {
+              "time": "11:20 PM",
+              "startsAt": "2026-12-18T17:50:00.000Z",
+              "audi": "AUDI 3",
+              "status": "available",
+              "seatsAvailable": 114,
+              "seatsTotal": 140,
+              "prices": [
+                130
+              ],
+              "classes": [
+                {
+                  "label": "ELITE",
+                  "price": 130,
+                  "available": 114,
+                  "total": 140
+                }
+              ],
+              "subtitle": "ENG",
+              "bookingUrl": "https://ticketnew.com/movies/seat-layout/6qgsw71c3s?encsessionid=1037507-35483__1797616200__14__12962-ob673r-6qgsw71c3s&fromdate=2026-12-18&freeseating=false&fromsessions=true&type=CINEMAS"
+            }
+          ],
+          "poster": "/assets/posters/dune-part-three.jpg"
+        },
+        {
+          "title": "Makkal Kaavalan",
+          "contentId": 235146,
+          "slug": "makkal-kaavalan",
+          "rating": "UA16+",
+          "language": "Tamil",
+          "format": "2D",
+          "showtimes": [
+            {
+              "time": "8:15 PM",
+              "startsAt": "2026-12-18T14:45:00.000Z",
+              "audi": "AUDI 3",
+              "status": "available",
+              "seatsAvailable": 108,
+              "seatsTotal": 140,
+              "prices": [
+                130
+              ],
+              "classes": [
+                {
+                  "label": "ELITE",
+                  "price": 130,
+                  "available": 108,
+                  "total": 140
+                }
+              ],
+              "subtitle": "ENG",
+              "bookingUrl": "https://ticketnew.com/movies/seat-layout/8xkwre26r3t?encsessionid=1037507-35584__1797605100__14__12960-obfb16-8xkwre26r3t&fromdate=2026-12-18&freeseating=false&fromsessions=true&type=CINEMAS"
+            }
+          ],
+          "poster": "/assets/posters/makkal-kaavalan.jpg"
+        },
+        {
+          "title": "Arivu",
+          "contentId": 240263,
+          "slug": "arivu",
+          "rating": "UA13+",
+          "language": "Tamil",
+          "format": "2D",
+          "showtimes": [
+            {
+              "time": "12:50 PM",
+              "startsAt": "2026-12-18T07:20:00.000Z",
+              "audi": "AUDI 3",
+              "status": "available",
+              "seatsAvailable": 120,
+              "seatsTotal": 140,
+              "prices": [
+                130
+              ],
+              "classes": [
+                {
+                  "label": "ELITE",
+                  "price": 130,
+                  "available": 120,
+                  "total": 140
+                }
+              ],
+              "subtitle": "ENG",
+              "bookingUrl": "https://ticketnew.com/movies/seat-layout/ymgo6ryx0v2?encsessionid=1037507-35602__1797578400__14__12963-obfhr5-ymgo6ryx0v2&fromdate=2026-12-18&freeseating=false&fromsessions=true&type=CINEMAS"
+            }
+          ],
+          "poster": "/assets/posters/arivu.jpg"
+        },
+        {
+          "title": "Mr. Bhaarath",
+          "contentId": 229748,
+          "slug": "mr-bhaarath",
+          "rating": "U",
+          "language": "Tamil",
+          "format": "2D",
+          "showtimes": [
+            {
+              "time": "1:30 PM",
+              "startsAt": "2026-12-18T08:00:00.000Z",
+              "audi": "AUDI 4",
+              "status": "available",
+              "seatsAvailable": 74,
+              "seatsTotal": 96,
+              "prices": [
+                180
+              ],
+              "classes": [
+                {
+                  "label": "LOUNGE",
+                  "price": 180,
+                  "available": 74,
+                  "total": 96
+                }
+              ],
+              "subtitle": "ENG",
+              "bookingUrl": "https://ticketnew.com/movies/seat-layout/53woj7roc4b?encsessionid=1037507-35608__1797580800__15__12968-obbswa-53woj7roc4b&fromdate=2026-12-18&freeseating=false&fromsessions=true&type=CINEMAS"
+            }
+          ],
+          "poster": "/assets/posters/mr-bhaarath.jpg"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "movies": [
+        {
+          "title": "Avengers: Doomsday",
+          "contentId": 176735,
+          "slug": "avengers-doomsday",
+          "rating": "UA13+",
+          "language": "English",
+          "format": "3D",
+          "showtimes": [
+            {
+              "time": "6:00 AM",
+              "startsAt": "2026-12-19T00:30:00.000Z",
+              "audi": "AUDI 1",
+              "status": "available",
+              "seatsAvailable": 316,
+              "seatsTotal": 532,
+              "prices": [
+                180
+              ],
+              "classes": [
+                {
+                  "label": "LOUNGE",
+                  "price": 180,
+                  "available": 0,
+                  "total": 16
+                },
+                {
+                  "label": "ELITE",
+                  "price": 180,
+                  "available": 62,
+                  "total": 207
+                },
+                {
+                  "label": "ECONOMY",
+                  "price": 180,
+                  "available": 67,
+                  "total": 67
+                }
+              ],
+              "subtitle": "ENG",
+              "bookingUrl": "https://ticketnew.com/movies/seat-layout/mm5dpqtqjz?encsessionid=1037507-35476__1797640200__12__12892-obbyle-mm5dpqtqjz&fromdate=2026-12-19&freeseating=false&fromsessions=true&type=CINEMAS"
+            },
+            {
+              "time": "9:35 AM",
+              "startsAt": "2026-12-19T04:05:00.000Z",
+              "audi": "AUDI 1",
+              "status": "filling",
+              "seatsAvailable": 153,
+              "seatsTotal": 532,
+              "prices": [
+                180
+              ],
+              "classes": [
+                {
+                  "label": "LOUNGE",
+                  "price": 180,
+                  "available": 0,
+                  "total": 16
+                },
+                {
+                  "label": "ELITE",
+                  "price": 180,
+                  "available": 19,
+                  "total": 207
+                },
+                {
+                  "label": "ECONOMY",
+                  "price": 180,
+                  "available": 67,
+                  "total": 67
+                }
+              ],
+              "subtitle": "ENG",
+              "bookingUrl": "https://ticketnew.com/movies/seat-layout/mm5dpqtqjz?encsessionid=1037507-35476__1797653100__12__12893-obbyle-mm5dpqtqjz&fromdate=2026-12-19&freeseating=false&fromsessions=true&type=CINEMAS"
+            },
+            {
+              "time": "8:20 PM",
+              "startsAt": "2026-12-19T14:50:00.000Z",
+              "audi": "AUDI 1",
+              "status": "filling",
+              "seatsAvailable": 84,
+              "seatsTotal": 532,
+              "prices": [
+                180
+              ],
+              "classes": [
+                {
+                  "label": "LOUNGE",
+                  "price": 180,
+                  "available": 0,
+                  "total": 16
+                },
+                {
+                  "label": "ELITE",
+                  "price": 180,
+                  "available": 0,
+                  "total": 207
+                },
+                {
+                  "label": "ECONOMY",
+                  "price": 180,
+                  "available": 67,
+                  "total": 67
+                }
+              ],
+              "subtitle": "ENG",
+              "bookingUrl": "https://ticketnew.com/movies/seat-layout/mm5dpqtqjz?encsessionid=1037507-35476__1797691800__12__12896-obbyle-mm5dpqtqjz&fromdate=2026-12-19&freeseating=false&fromsessions=true&type=CINEMAS"
+            }
+          ],
+          "poster": "/assets/posters/avengers-doomsday.jpg"
+        },
+        {
+          "title": "Avengers: Doomsday",
+          "contentId": 176735,
+          "slug": "avengers-doomsday",
+          "rating": "UA13+",
+          "language": "Tamil",
+          "format": "2D",
+          "showtimes": [
+            {
+              "time": "9:20 AM",
+              "startsAt": "2026-12-19T03:50:00.000Z",
+              "audi": "AUDI 4",
+              "status": "available",
+              "seatsAvailable": 50,
+              "seatsTotal": 96,
+              "prices": [
+                180
+              ],
+              "classes": [
+                {
+                  "label": "LOUNGE",
+                  "price": 180,
+                  "available": 50,
+                  "total": 96
+                }
+              ],
+              "subtitle": null,
+              "bookingUrl": "https://ticketnew.com/movies/seat-layout/chjp5dfqh1?encsessionid=1037507-35477__1797652200__15__12985-ob8u0r-chjp5dfqh1&fromdate=2026-12-19&freeseating=false&fromsessions=true&type=CINEMAS"
+            },
+            {
+              "time": "4:10 PM",
+              "startsAt": "2026-12-19T10:40:00.000Z",
+              "audi": "AUDI 4",
+              "status": "filling",
+              "seatsAvailable": 36,
+              "seatsTotal": 96,
+              "prices": [
+                180
+              ],
+              "classes": [
+                {
+                  "label": "LOUNGE",
+                  "price": 180,
+                  "available": 36,
+                  "total": 96
+                }
+              ],
+              "subtitle": null,
+              "bookingUrl": "https://ticketnew.com/movies/seat-layout/chjp5dfqh1?encsessionid=1037507-35477__1797676800__15__12986-ob8u0r-chjp5dfqh1&fromdate=2026-12-19&freeseating=false&fromsessions=true&type=CINEMAS"
+            },
+            {
+              "time": "11:55 PM",
+              "startsAt": "2026-12-19T18:25:00.000Z",
+              "audi": "AUDI 1",
+              "status": "filling",
+              "seatsAvailable": 92,
+              "seatsTotal": 532,
+              "prices": [
+                180
+              ],
+              "classes": [
+                {
+                  "label": "LOUNGE",
+                  "price": 180,
+                  "available": 0,
+                  "total": 16
+                },
+                {
+                  "label": "ELITE",
+                  "price": 180,
+                  "available": 5,
+                  "total": 207
+                },
+                {
+                  "label": "ECONOMY",
+                  "price": 180,
+                  "available": 64,
+                  "total": 67
+                }
+              ],
+              "subtitle": null,
+              "bookingUrl": "https://ticketnew.com/movies/seat-layout/chjp5dfqh1?encsessionid=1037507-35477__1797704700__12__12897-ob8u0r-chjp5dfqh1&fromdate=2026-12-19&freeseating=false&fromsessions=true&type=CINEMAS"
+            }
+          ],
+          "poster": "/assets/posters/avengers-doomsday.jpg"
+        },
+        {
+          "title": "Avengers: Doomsday",
+          "contentId": 176735,
+          "slug": "avengers-doomsday",
+          "rating": "UA13+",
+          "language": "English",
+          "format": "2D",
+          "showtimes": [
+            {
+              "time": "12:50 PM",
+              "startsAt": "2026-12-19T07:20:00.000Z",
+              "audi": "AUDI 4",
+              "status": "available",
+              "seatsAvailable": 50,
+              "seatsTotal": 96,
+              "prices": [
+                180
+              ],
+              "classes": [
+                {
+                  "label": "LOUNGE",
+                  "price": 180,
+                  "available": 50,
+                  "total": 96
+                }
+              ],
+              "subtitle": null,
+              "bookingUrl": "https://ticketnew.com/movies/seat-layout/mm5dpqtqjz?encsessionid=1037507-35475__1797664800__15__12987-ob66kn-mm5dpqtqjz&fromdate=2026-12-19&freeseating=false&fromsessions=true&type=CINEMAS"
+            },
+            {
+              "time": "4:45 PM",
+              "startsAt": "2026-12-19T11:15:00.000Z",
+              "audi": "AUDI 1",
+              "status": "filling",
+              "seatsAvailable": 74,
+              "seatsTotal": 532,
+              "prices": [
+                180
+              ],
+              "classes": [
+                {
+                  "label": "LOUNGE",
+                  "price": 180,
+                  "available": 0,
+                  "total": 16
+                },
+                {
+                  "label": "ELITE",
+                  "price": 180,
+                  "available": 0,
+                  "total": 207
+                },
+                {
+                  "label": "ECONOMY",
+                  "price": 180,
+                  "available": 67,
+                  "total": 67
+                }
+              ],
+              "subtitle": null,
+              "bookingUrl": "https://ticketnew.com/movies/seat-layout/mm5dpqtqjz?encsessionid=1037507-35475__1797678900__12__12895-ob66kn-mm5dpqtqjz&fromdate=2026-12-19&freeseating=false&fromsessions=true&type=CINEMAS"
+            },
+            {
+              "time": "7:40 PM",
+              "startsAt": "2026-12-19T14:10:00.000Z",
+              "audi": "AUDI 4",
+              "status": "filling",
+              "seatsAvailable": 38,
+              "seatsTotal": 96,
+              "prices": [
+                180
+              ],
+              "classes": [
+                {
+                  "label": "LOUNGE",
+                  "price": 180,
+                  "available": 38,
+                  "total": 96
+                }
+              ],
+              "subtitle": null,
+              "bookingUrl": "https://ticketnew.com/movies/seat-layout/mm5dpqtqjz?encsessionid=1037507-35475__1797689400__15__12988-ob66kn-mm5dpqtqjz&fromdate=2026-12-19&freeseating=false&fromsessions=true&type=CINEMAS"
+            }
+          ],
+          "poster": "/assets/posters/avengers-doomsday.jpg"
+        },
+        {
+          "title": "Avengers: Doomsday",
+          "contentId": 176735,
+          "slug": "avengers-doomsday",
+          "rating": "UA13+",
+          "language": "Tamil",
+          "format": "3D",
+          "showtimes": [
+            {
+              "time": "1:10 PM",
+              "startsAt": "2026-12-19T07:40:00.000Z",
+              "audi": "AUDI 1",
+              "status": "almost-full",
+              "seatsAvailable": 49,
+              "seatsTotal": 532,
+              "prices": [
+                180
+              ],
+              "classes": [
+                {
+                  "label": "LOUNGE",
+                  "price": 180,
+                  "available": 0,
+                  "total": 16
+                },
+                {
+                  "label": "ELITE",
+                  "price": 180,
+                  "available": 0,
+                  "total": 207
+                },
+                {
+                  "label": "ECONOMY",
+                  "price": 180,
+                  "available": 45,
+                  "total": 67
+                }
+              ],
+              "subtitle": null,
+              "bookingUrl": "https://ticketnew.com/movies/seat-layout/chjp5dfqh1?encsessionid=1037507-35478__1797666000__12__12894-obep4e-chjp5dfqh1&fromdate=2026-12-19&freeseating=false&fromsessions=true&type=CINEMAS"
+            }
+          ],
+          "poster": "/assets/posters/avengers-doomsday.jpg"
+        },
+        {
+          "title": "Love Bite",
+          "contentId": 222683,
+          "slug": "love-bite",
+          "rating": "UA16+",
+          "language": "Tamil",
+          "format": "2D",
+          "showtimes": [
+            {
+              "time": "12:30 PM",
+              "startsAt": "2026-12-19T07:00:00.000Z",
+              "audi": "AUDI 2",
+              "status": "available",
+              "seatsAvailable": 192,
+              "seatsTotal": 254,
+              "prices": [
+                130
+              ],
+              "classes": [
+                {
+                  "label": "ELITE",
+                  "price": 130,
+                  "available": 192,
+                  "total": 254
+                }
+              ],
+              "subtitle": "ENG",
+              "bookingUrl": "https://ticketnew.com/movies/seat-layout/yvn1iz1msc4?encsessionid=1037507-35671__1797663600__13__12975-obfht2-yvn1iz1msc4&fromdate=2026-12-19&freeseating=false&fromsessions=true&type=CINEMAS"
+            },
+            {
+              "time": "4:00 PM",
+              "startsAt": "2026-12-19T10:30:00.000Z",
+              "audi": "AUDI 2",
+              "status": "available",
+              "seatsAvailable": 181,
+              "seatsTotal": 254,
+              "prices": [
+                130
+              ],
+              "classes": [
+                {
+                  "label": "ELITE",
+                  "price": 130,
+                  "available": 181,
+                  "total": 254
+                }
+              ],
+              "subtitle": "ENG",
+              "bookingUrl": "https://ticketnew.com/movies/seat-layout/yvn1iz1msc4?encsessionid=1037507-35671__1797676200__13__12976-obfht2-yvn1iz1msc4&fromdate=2026-12-19&freeseating=false&fromsessions=true&type=CINEMAS"
+            },
+            {
+              "time": "7:30 PM",
+              "startsAt": "2026-12-19T14:00:00.000Z",
+              "audi": "AUDI 2",
+              "status": "available",
+              "seatsAvailable": 111,
+              "seatsTotal": 254,
+              "prices": [
+                130
+              ],
+              "classes": [
+                {
+                  "label": "ELITE",
+                  "price": 130,
+                  "available": 111,
+                  "total": 254
+                }
+              ],
+              "subtitle": "ENG",
+              "bookingUrl": "https://ticketnew.com/movies/seat-layout/yvn1iz1msc4?encsessionid=1037507-35671__1797688800__13__12977-obfht2-yvn1iz1msc4&fromdate=2026-12-19&freeseating=false&fromsessions=true&type=CINEMAS"
+            },
+            {
+              "time": "11:00 PM",
+              "startsAt": "2026-12-19T17:30:00.000Z",
+              "audi": "AUDI 2",
+              "status": "available",
+              "seatsAvailable": 166,
+              "seatsTotal": 254,
+              "prices": [
+                130
+              ],
+              "classes": [
+                {
+                  "label": "ELITE",
+                  "price": 130,
+                  "available": 166,
+                  "total": 254
+                }
+              ],
+              "subtitle": "ENG",
+              "bookingUrl": "https://ticketnew.com/movies/seat-layout/yvn1iz1msc4?encsessionid=1037507-35671__1797701400__13__12978-obfht2-yvn1iz1msc4&fromdate=2026-12-19&freeseating=false&fromsessions=true&type=CINEMAS"
+            }
+          ],
+          "poster": "/assets/posters/love-bite.jpg"
+        },
+        {
+          "title": "Dune: Part Three",
+          "contentId": 207332,
+          "slug": "dune-part-three",
+          "rating": "UA16+",
+          "language": "English",
+          "format": "2D",
+          "showtimes": [
+            {
+              "time": "10:20 AM",
+              "startsAt": "2026-12-19T04:50:00.000Z",
+              "audi": "AUDI 3",
+              "status": "available",
+              "seatsAvailable": 103,
+              "seatsTotal": 140,
+              "prices": [
+                130
+              ],
+              "classes": [
+                {
+                  "label": "ELITE",
+                  "price": 130,
+                  "available": 103,
+                  "total": 140
+                }
+              ],
+              "subtitle": "ENG",
+              "bookingUrl": "https://ticketnew.com/movies/seat-layout/6qgsw71c3s?encsessionid=1037507-35483__1797655800__14__12979-ob673r-6qgsw71c3s&fromdate=2026-12-19&freeseating=false&fromsessions=true&type=CINEMAS"
+            },
+            {
+              "time": "1:50 PM",
+              "startsAt": "2026-12-19T08:20:00.000Z",
+              "audi": "AUDI 3",
+              "status": "available",
+              "seatsAvailable": 111,
+              "seatsTotal": 140,
+              "prices": [
+                130
+              ],
+              "classes": [
+                {
+                  "label": "ELITE",
+                  "price": 130,
+                  "available": 111,
+                  "total": 140
+                }
+              ],
+              "subtitle": "ENG",
+              "bookingUrl": "https://ticketnew.com/movies/seat-layout/6qgsw71c3s?encsessionid=1037507-35483__1797668400__14__12980-ob673r-6qgsw71c3s&fromdate=2026-12-19&freeseating=false&fromsessions=true&type=CINEMAS"
+            }
+          ],
+          "poster": "/assets/posters/dune-part-three.jpg"
+        },
+        {
+          "title": "Makkal Kaavalan",
+          "contentId": 235146,
+          "slug": "makkal-kaavalan",
+          "rating": "UA16+",
+          "language": "Tamil",
+          "format": "2D",
+          "showtimes": [
+            {
+              "time": "11:10 PM",
+              "startsAt": "2026-12-19T17:40:00.000Z",
+              "audi": "AUDI 4",
+              "status": "available",
+              "seatsAvailable": 82,
+              "seatsTotal": 96,
+              "prices": [
+                180
+              ],
+              "classes": [
+                {
+                  "label": "LOUNGE",
+                  "price": 180,
+                  "available": 82,
+                  "total": 96
+                }
+              ],
+              "subtitle": "ENG",
+              "bookingUrl": "https://ticketnew.com/movies/seat-layout/8xkwre26r3t?encsessionid=1037507-35584__1797702000__15__12990-obfb16-8xkwre26r3t&fromdate=2026-12-19&freeseating=false&fromsessions=true&type=CINEMAS"
+            }
+          ],
+          "poster": "/assets/posters/makkal-kaavalan.jpg"
+        },
+        {
+          "title": "Arivu",
+          "contentId": 240263,
+          "slug": "arivu",
+          "rating": "UA13+",
+          "language": "Tamil",
+          "format": "2D",
+          "showtimes": [
+            {
+              "time": "8:15 PM",
+              "startsAt": "2026-12-19T14:45:00.000Z",
+              "audi": "AUDI 3",
+              "status": "available",
+              "seatsAvailable": 97,
+              "seatsTotal": 140,
+              "prices": [
+                130
+              ],
+              "classes": [
+                {
+                  "label": "ELITE",
+                  "price": 130,
+                  "available": 97,
+                  "total": 140
+                }
+              ],
+              "subtitle": "ENG",
+              "bookingUrl": "https://ticketnew.com/movies/seat-layout/ymgo6ryx0v2?encsessionid=1037507-35602__1797691500__14__12982-obfhr5-ymgo6ryx0v2&fromdate=2026-12-19&freeseating=false&fromsessions=true&type=CINEMAS"
+            }
+          ],
+          "poster": "/assets/posters/arivu.jpg"
+        },
+        {
+          "title": "Mr. Bhaarath",
+          "contentId": 229748,
+          "slug": "mr-bhaarath",
+          "rating": "U",
+          "language": "Tamil",
+          "format": "2D",
+          "showtimes": [
+            {
+              "time": "5:20 PM",
+              "startsAt": "2026-12-19T11:50:00.000Z",
+              "audi": "AUDI 3",
+              "status": "available",
+              "seatsAvailable": 80,
+              "seatsTotal": 140,
+              "prices": [
+                130
+              ],
+              "classes": [
+                {
+                  "label": "ELITE",
+                  "price": 130,
+                  "available": 80,
+                  "total": 140
+                }
+              ],
+              "subtitle": "ENG",
+              "bookingUrl": "https://ticketnew.com/movies/seat-layout/53woj7roc4b?encsessionid=1037507-35608__1797681000__14__12981-obbswa-53woj7roc4b&fromdate=2026-12-19&freeseating=false&fromsessions=true&type=CINEMAS"
+            }
+          ],
+          "poster": "/assets/posters/mr-bhaarath.jpg"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "movies": [
+        {
+          "title": "Avengers: Doomsday",
+          "contentId": 176735,
+          "slug": "avengers-doomsday",
+          "rating": "UA13+",
+          "language": "English",
+          "format": "3D",
+          "showtimes": [
+            {
+              "time": "6:00 AM",
+              "startsAt": "2026-12-20T00:30:00.000Z",
+              "audi": "AUDI 1",
+              "status": "available",
+              "seatsAvailable": 304,
+              "seatsTotal": 532,
+              "prices": [
+                180
+              ],
+              "classes": [
+                {
+                  "label": "LOUNGE",
+                  "price": 180,
+                  "available": 0,
+                  "total": 16
+                },
+                {
+                  "label": "ELITE",
+                  "price": 180,
+                  "available": 54,
+                  "total": 207
+                },
+                {
+                  "label": "ECONOMY",
+                  "price": 180,
+                  "available": 67,
+                  "total": 67
+                }
+              ],
+              "subtitle": "ENG",
+              "bookingUrl": "https://ticketnew.com/movies/seat-layout/mm5dpqtqjz?encsessionid=1037507-35476__1797726600__12__12902-obbyle-mm5dpqtqjz&fromdate=2026-12-20&freeseating=false&fromsessions=true&type=CINEMAS"
+            },
+            {
+              "time": "9:35 AM",
+              "startsAt": "2026-12-20T04:05:00.000Z",
+              "audi": "AUDI 1",
+              "status": "filling",
+              "seatsAvailable": 138,
+              "seatsTotal": 532,
+              "prices": [
+                180
+              ],
+              "classes": [
+                {
+                  "label": "LOUNGE",
+                  "price": 180,
+                  "available": 0,
+                  "total": 16
+                },
+                {
+                  "label": "ELITE",
+                  "price": 180,
+                  "available": 20,
+                  "total": 207
+                },
+                {
+                  "label": "ECONOMY",
+                  "price": 180,
+                  "available": 67,
+                  "total": 67
+                }
+              ],
+              "subtitle": "ENG",
+              "bookingUrl": "https://ticketnew.com/movies/seat-layout/mm5dpqtqjz?encsessionid=1037507-35476__1797739500__12__12903-obbyle-mm5dpqtqjz&fromdate=2026-12-20&freeseating=false&fromsessions=true&type=CINEMAS"
+            },
+            {
+              "time": "8:20 PM",
+              "startsAt": "2026-12-20T14:50:00.000Z",
+              "audi": "AUDI 1",
+              "status": "filling",
+              "seatsAvailable": 212,
+              "seatsTotal": 532,
+              "prices": [
+                180
+              ],
+              "classes": [
+                {
+                  "label": "LOUNGE",
+                  "price": 180,
+                  "available": 0,
+                  "total": 16
+                },
+                {
+                  "label": "ELITE",
+                  "price": 180,
+                  "available": 5,
+                  "total": 207
+                },
+                {
+                  "label": "ECONOMY",
+                  "price": 180,
+                  "available": 67,
+                  "total": 67
+                }
+              ],
+              "subtitle": "ENG",
+              "bookingUrl": "https://ticketnew.com/movies/seat-layout/mm5dpqtqjz?encsessionid=1037507-35476__1797778200__12__12906-obbyle-mm5dpqtqjz&fromdate=2026-12-20&freeseating=false&fromsessions=true&type=CINEMAS"
+            }
+          ],
+          "poster": "/assets/posters/avengers-doomsday.jpg"
+        },
+        {
+          "title": "Avengers: Doomsday",
+          "contentId": 176735,
+          "slug": "avengers-doomsday",
+          "rating": "UA13+",
+          "language": "Tamil",
+          "format": "2D",
+          "showtimes": [
+            {
+              "time": "9:20 AM",
+              "startsAt": "2026-12-20T03:50:00.000Z",
+              "audi": "AUDI 4",
+              "status": "available",
+              "seatsAvailable": 50,
+              "seatsTotal": 96,
+              "prices": [
+                180
+              ],
+              "classes": [
+                {
+                  "label": "LOUNGE",
+                  "price": 180,
+                  "available": 50,
+                  "total": 96
+                }
+              ],
+              "subtitle": null,
+              "bookingUrl": "https://ticketnew.com/movies/seat-layout/chjp5dfqh1?encsessionid=1037507-35477__1797738600__15__13001-ob8u0r-chjp5dfqh1&fromdate=2026-12-20&freeseating=false&fromsessions=true&type=CINEMAS"
+            },
+            {
+              "time": "4:10 PM",
+              "startsAt": "2026-12-20T10:40:00.000Z",
+              "audi": "AUDI 4",
+              "status": "filling",
+              "seatsAvailable": 38,
+              "seatsTotal": 96,
+              "prices": [
+                180
+              ],
+              "classes": [
+                {
+                  "label": "LOUNGE",
+                  "price": 180,
+                  "available": 38,
+                  "total": 96
+                }
+              ],
+              "subtitle": null,
+              "bookingUrl": "https://ticketnew.com/movies/seat-layout/chjp5dfqh1?encsessionid=1037507-35477__1797763200__15__13003-ob8u0r-chjp5dfqh1&fromdate=2026-12-20&freeseating=false&fromsessions=true&type=CINEMAS"
+            },
+            {
+              "time": "11:55 PM",
+              "startsAt": "2026-12-20T18:25:00.000Z",
+              "audi": "AUDI 1",
+              "status": "available",
+              "seatsAvailable": 368,
+              "seatsTotal": 532,
+              "prices": [
+                180
+              ],
+              "classes": [
+                {
+                  "label": "LOUNGE",
+                  "price": 180,
+                  "available": 0,
+                  "total": 16
+                },
+                {
+                  "label": "ELITE",
+                  "price": 180,
+                  "available": 83,
+                  "total": 207
+                },
+                {
+                  "label": "ECONOMY",
+                  "price": 180,
+                  "available": 67,
+                  "total": 67
+                }
+              ],
+              "subtitle": null,
+              "bookingUrl": "https://ticketnew.com/movies/seat-layout/chjp5dfqh1?encsessionid=1037507-35477__1797791100__12__12907-ob8u0r-chjp5dfqh1&fromdate=2026-12-20&freeseating=false&fromsessions=true&type=CINEMAS"
+            }
+          ],
+          "poster": "/assets/posters/avengers-doomsday.jpg"
+        },
+        {
+          "title": "Avengers: Doomsday",
+          "contentId": 176735,
+          "slug": "avengers-doomsday",
+          "rating": "UA13+",
+          "language": "English",
+          "format": "2D",
+          "showtimes": [
+            {
+              "time": "12:50 PM",
+              "startsAt": "2026-12-20T07:20:00.000Z",
+              "audi": "AUDI 4",
+              "status": "available",
+              "seatsAvailable": 50,
+              "seatsTotal": 96,
+              "prices": [
+                180
+              ],
+              "classes": [
+                {
+                  "label": "LOUNGE",
+                  "price": 180,
+                  "available": 50,
+                  "total": 96
+                }
+              ],
+              "subtitle": null,
+              "bookingUrl": "https://ticketnew.com/movies/seat-layout/mm5dpqtqjz?encsessionid=1037507-35475__1797751200__15__13002-ob66kn-mm5dpqtqjz&fromdate=2026-12-20&freeseating=false&fromsessions=true&type=CINEMAS"
+            },
+            {
+              "time": "4:45 PM",
+              "startsAt": "2026-12-20T11:15:00.000Z",
+              "audi": "AUDI 1",
+              "status": "filling",
+              "seatsAvailable": 90,
+              "seatsTotal": 532,
+              "prices": [
+                180
+              ],
+              "classes": [
+                {
+                  "label": "LOUNGE",
+                  "price": 180,
+                  "available": 0,
+                  "total": 16
+                },
+                {
+                  "label": "ELITE",
+                  "price": 180,
+                  "available": 0,
+                  "total": 207
+                },
+                {
+                  "label": "ECONOMY",
+                  "price": 180,
+                  "available": 67,
+                  "total": 67
+                }
+              ],
+              "subtitle": null,
+              "bookingUrl": "https://ticketnew.com/movies/seat-layout/mm5dpqtqjz?encsessionid=1037507-35475__1797765300__12__12905-ob66kn-mm5dpqtqjz&fromdate=2026-12-20&freeseating=false&fromsessions=true&type=CINEMAS"
+            },
+            {
+              "time": "7:40 PM",
+              "startsAt": "2026-12-20T14:10:00.000Z",
+              "audi": "AUDI 4",
+              "status": "available",
+              "seatsAvailable": 62,
+              "seatsTotal": 96,
+              "prices": [
+                180
+              ],
+              "classes": [
+                {
+                  "label": "LOUNGE",
+                  "price": 180,
+                  "available": 62,
+                  "total": 96
+                }
+              ],
+              "subtitle": null,
+              "bookingUrl": "https://ticketnew.com/movies/seat-layout/mm5dpqtqjz?encsessionid=1037507-35475__1797775800__15__13004-ob66kn-mm5dpqtqjz&fromdate=2026-12-20&freeseating=false&fromsessions=true&type=CINEMAS"
+            }
+          ],
+          "poster": "/assets/posters/avengers-doomsday.jpg"
+        },
+        {
+          "title": "Avengers: Doomsday",
+          "contentId": 176735,
+          "slug": "avengers-doomsday",
+          "rating": "UA13+",
+          "language": "Tamil",
+          "format": "3D",
+          "showtimes": [
+            {
+              "time": "1:10 PM",
+              "startsAt": "2026-12-20T07:40:00.000Z",
+              "audi": "AUDI 1",
+              "status": "almost-full",
+              "seatsAvailable": 45,
+              "seatsTotal": 532,
+              "prices": [
+                180
+              ],
+              "classes": [
+                {
+                  "label": "LOUNGE",
+                  "price": 180,
+                  "available": 0,
+                  "total": 16
+                },
+                {
+                  "label": "ELITE",
+                  "price": 180,
+                  "available": 0,
+                  "total": 207
+                },
+                {
+                  "label": "ECONOMY",
+                  "price": 180,
+                  "available": 45,
+                  "total": 67
+                }
+              ],
+              "subtitle": null,
+              "bookingUrl": "https://ticketnew.com/movies/seat-layout/chjp5dfqh1?encsessionid=1037507-35478__1797752400__12__12904-obep4e-chjp5dfqh1&fromdate=2026-12-20&freeseating=false&fromsessions=true&type=CINEMAS"
+            }
+          ],
+          "poster": "/assets/posters/avengers-doomsday.jpg"
+        },
+        {
+          "title": "Love Bite",
+          "contentId": 222683,
+          "slug": "love-bite",
+          "rating": "UA16+",
+          "language": "Tamil",
+          "format": "2D",
+          "showtimes": [
+            {
+              "time": "12:30 PM",
+              "startsAt": "2026-12-20T07:00:00.000Z",
+              "audi": "AUDI 2",
+              "status": "available",
+              "seatsAvailable": 201,
+              "seatsTotal": 254,
+              "prices": [
+                130
+              ],
+              "classes": [
+                {
+                  "label": "ELITE",
+                  "price": 130,
+                  "available": 201,
+                  "total": 254
+                }
+              ],
+              "subtitle": "ENG",
+              "bookingUrl": "https://ticketnew.com/movies/seat-layout/yvn1iz1msc4?encsessionid=1037507-35671__1797750000__13__12992-obfht2-yvn1iz1msc4&fromdate=2026-12-20&freeseating=false&fromsessions=true&type=CINEMAS"
+            },
+            {
+              "time": "4:00 PM",
+              "startsAt": "2026-12-20T10:30:00.000Z",
+              "audi": "AUDI 2",
+              "status": "available",
+              "seatsAvailable": 176,
+              "seatsTotal": 254,
+              "prices": [
+                130
+              ],
+              "classes": [
+                {
+                  "label": "ELITE",
+                  "price": 130,
+                  "available": 176,
+                  "total": 254
+                }
+              ],
+              "subtitle": "ENG",
+              "bookingUrl": "https://ticketnew.com/movies/seat-layout/yvn1iz1msc4?encsessionid=1037507-35671__1797762600__13__12993-obfht2-yvn1iz1msc4&fromdate=2026-12-20&freeseating=false&fromsessions=true&type=CINEMAS"
+            },
+            {
+              "time": "7:30 PM",
+              "startsAt": "2026-12-20T14:00:00.000Z",
+              "audi": "AUDI 2",
+              "status": "available",
+              "seatsAvailable": 213,
+              "seatsTotal": 254,
+              "prices": [
+                130
+              ],
+              "classes": [
+                {
+                  "label": "ELITE",
+                  "price": 130,
+                  "available": 213,
+                  "total": 254
+                }
+              ],
+              "subtitle": "ENG",
+              "bookingUrl": "https://ticketnew.com/movies/seat-layout/yvn1iz1msc4?encsessionid=1037507-35671__1797775200__13__12994-obfht2-yvn1iz1msc4&fromdate=2026-12-20&freeseating=false&fromsessions=true&type=CINEMAS"
+            },
+            {
+              "time": "11:00 PM",
+              "startsAt": "2026-12-20T17:30:00.000Z",
+              "audi": "AUDI 2",
+              "status": "available",
+              "seatsAvailable": 236,
+              "seatsTotal": 254,
+              "prices": [
+                130
+              ],
+              "classes": [
+                {
+                  "label": "ELITE",
+                  "price": 130,
+                  "available": 236,
+                  "total": 254
+                }
+              ],
+              "subtitle": "ENG",
+              "bookingUrl": "https://ticketnew.com/movies/seat-layout/yvn1iz1msc4?encsessionid=1037507-35671__1797787800__13__12995-obfht2-yvn1iz1msc4&fromdate=2026-12-20&freeseating=false&fromsessions=true&type=CINEMAS"
+            }
+          ],
+          "poster": "/assets/posters/love-bite.jpg"
+        },
+        {
+          "title": "Dune: Part Three",
+          "contentId": 207332,
+          "slug": "dune-part-three",
+          "rating": "UA16+",
+          "language": "English",
+          "format": "2D",
+          "showtimes": [
+            {
+              "time": "10:20 AM",
+              "startsAt": "2026-12-20T04:50:00.000Z",
+              "audi": "AUDI 3",
+              "status": "available",
+              "seatsAvailable": 123,
+              "seatsTotal": 140,
+              "prices": [
+                130
+              ],
+              "classes": [
+                {
+                  "label": "ELITE",
+                  "price": 130,
+                  "available": 123,
+                  "total": 140
+                }
+              ],
+              "subtitle": "ENG",
+              "bookingUrl": "https://ticketnew.com/movies/seat-layout/6qgsw71c3s?encsessionid=1037507-35483__1797742200__14__12996-ob673r-6qgsw71c3s&fromdate=2026-12-20&freeseating=false&fromsessions=true&type=CINEMAS"
+            },
+            {
+              "time": "1:50 PM",
+              "startsAt": "2026-12-20T08:20:00.000Z",
+              "audi": "AUDI 3",
+              "status": "available",
+              "seatsAvailable": 127,
+              "seatsTotal": 140,
+              "prices": [
+                130
+              ],
+              "classes": [
+                {
+                  "label": "ELITE",
+                  "price": 130,
+                  "available": 127,
+                  "total": 140
+                }
+              ],
+              "subtitle": "ENG",
+              "bookingUrl": "https://ticketnew.com/movies/seat-layout/6qgsw71c3s?encsessionid=1037507-35483__1797754800__14__12997-ob673r-6qgsw71c3s&fromdate=2026-12-20&freeseating=false&fromsessions=true&type=CINEMAS"
+            }
+          ],
+          "poster": "/assets/posters/dune-part-three.jpg"
+        },
+        {
+          "title": "Makkal Kaavalan",
+          "contentId": 235146,
+          "slug": "makkal-kaavalan",
+          "rating": "UA16+",
+          "language": "Tamil",
+          "format": "2D",
+          "showtimes": [
+            {
+              "time": "11:10 PM",
+              "startsAt": "2026-12-20T17:40:00.000Z",
+              "audi": "AUDI 4",
+              "status": "available",
+              "seatsAvailable": 88,
+              "seatsTotal": 96,
+              "prices": [
+                180
+              ],
+              "classes": [
+                {
+                  "label": "LOUNGE",
+                  "price": 180,
+                  "available": 88,
+                  "total": 96
+                }
+              ],
+              "subtitle": "ENG",
+              "bookingUrl": "https://ticketnew.com/movies/seat-layout/8xkwre26r3t?encsessionid=1037507-35584__1797788400__15__12989-obfb16-8xkwre26r3t&fromdate=2026-12-20&freeseating=false&fromsessions=true&type=CINEMAS"
+            }
+          ],
+          "poster": "/assets/posters/makkal-kaavalan.jpg"
+        },
+        {
+          "title": "Arivu",
+          "contentId": 240263,
+          "slug": "arivu",
+          "rating": "UA13+",
+          "language": "Tamil",
+          "format": "2D",
+          "showtimes": [
+            {
+              "time": "8:15 PM",
+              "startsAt": "2026-12-20T14:45:00.000Z",
+              "audi": "AUDI 3",
+              "status": "available",
+              "seatsAvailable": 127,
+              "seatsTotal": 140,
+              "prices": [
+                130
+              ],
+              "classes": [
+                {
+                  "label": "ELITE",
+                  "price": 130,
+                  "available": 127,
+                  "total": 140
+                }
+              ],
+              "subtitle": "ENG",
+              "bookingUrl": "https://ticketnew.com/movies/seat-layout/ymgo6ryx0v2?encsessionid=1037507-35602__1797777900__14__12999-obfhr5-ymgo6ryx0v2&fromdate=2026-12-20&freeseating=false&fromsessions=true&type=CINEMAS"
+            }
+          ],
+          "poster": "/assets/posters/arivu.jpg"
+        },
+        {
+          "title": "Mr. Bhaarath",
+          "contentId": 229748,
+          "slug": "mr-bhaarath",
+          "rating": "U",
+          "language": "Tamil",
+          "format": "2D",
+          "showtimes": [
+            {
+              "time": "5:20 PM",
+              "startsAt": "2026-12-20T11:50:00.000Z",
+              "audi": "AUDI 3",
+              "status": "available",
+              "seatsAvailable": 111,
+              "seatsTotal": 140,
+              "prices": [
+                130
+              ],
+              "classes": [
+                {
+                  "label": "ELITE",
+                  "price": 130,
+                  "available": 111,
+                  "total": 140
+                }
+              ],
+              "subtitle": "ENG",
+              "bookingUrl": "https://ticketnew.com/movies/seat-layout/53woj7roc4b?encsessionid=1037507-35608__1797767400__14__12998-obbswa-53woj7roc4b&fromdate=2026-12-20&freeseating=false&fromsessions=true&type=CINEMAS"
+            }
+          ],
+          "poster": "/assets/posters/mr-bhaarath.jpg"
+        }
+      ]
+    }
+  ],
+  "films": {
+    "avengers-doomsday": {
+      "slug": "avengers-doomsday",
+      "contentId": 176735,
+      "title": "Avengers: Doomsday",
+      "rating": "UA13+",
+      "duration": 150,
+      "genres": [
+        "Superhero",
+        "Action",
+        "Adventure"
+      ],
+      "languages": [
+        "Tamil",
+        "English"
+      ],
+      "releaseDate": "2026-12-17",
+      "bookingStatus": "New Release",
+      "poster": "/assets/posters/avengers-doomsday.jpg",
+      "posterRemote": "https://b.zmtcdn.com/data/edition_assets/17948391504201018.jpg",
+      "detailUrl": "https://ticketnew.com/movies/avengers-doomsday-movie-detail-176735",
+      "synopsis": "The Marvel multiverse stands on the brink of collapse as iconic heroes from different universes are forced into an epic battle against Doctor Doom. Survival demands unlikely alliances in the MCU's biggest crossover yet.",
+      "trailer": "7SlptRQ_kPU",
+      "cast": [
+        "Robert Downey Jr.",
+        "Chris Evans",
+        "Chris Hemsworth",
+        "Tom Hiddleston",
+        "Paul Rudd",
+        "Pedro Pascal",
+        "Anthony Mackie",
+        "Florence Pugh"
+      ],
+      "crew": [],
+      "detailsUpdatedAt": "2026-12-18T06:18:19.811Z"
+    },
+    "love-bite": {
+      "slug": "love-bite",
+      "contentId": 222683,
+      "title": "Love Bite",
+      "rating": "UA16+",
+      "duration": 143,
+      "genres": [
+        "Horror",
+        "Comedy"
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "releaseDate": "2026-12-18",
+      "bookingStatus": "New Release",
+      "poster": "/assets/posters/love-bite.jpg",
+      "posterRemote": "https://b.zmtcdn.com/data/edition_assets/17972101564973347.jpg",
+      "detailUrl": "https://ticketnew.com/movies/love-bite-movie-detail-222683",
+      "synopsis": "When a failed idol heist triggers a zombie outbreak in Kadiyur, Kathir and Amirtha find themselves fighting for survival. Can the villagers survive the undead chaos unleashed by one disastrous robbery?\n\nAccessibility through Audio Description (AD) & Closed Captions (CC) is available for this movie on the 'CineDubs' app.\n",
+      "trailer": "k1tnE89PaxA",
+      "cast": [
+        "Santhanam",
+        "Aparna Das",
+        "Anandraj",
+        "Motta Rajendran",
+        "VTV Ganesh",
+        "Redin Kingsley",
+        "Adithya Kathir",
+        "Bjorn Surrao"
+      ],
+      "crew": [],
+      "detailsUpdatedAt": "2026-12-18T06:18:20.802Z"
+    },
+    "dune-part-three": {
+      "slug": "dune-part-three",
+      "contentId": 207332,
+      "title": "Dune: Part Three",
+      "rating": "UA16+",
+      "duration": 150,
+      "genres": [
+        "Action",
+        "Sci-Fi",
+        "Adventure"
+      ],
+      "languages": [
+        "English"
+      ],
+      "releaseDate": "2026-12-18",
+      "bookingStatus": "New Release",
+      "poster": "/assets/posters/dune-part-three.jpg",
+      "posterRemote": "https://b.zmtcdn.com/data/edition_assets/17972095757810879.jpg",
+      "detailUrl": "https://ticketnew.com/movies/dune-part-three-movie-detail-207332",
+      "synopsis": "Twelve years after the events of the previous chapter, Paul Atreides rules as Emperor of the known universe but faces mounting rebellion from rival Houses and internal betrayal. Worshipped by the Fremen and feared by his enemies, he must confront the cost of power and the consequences of his choices. As alliances shift and a new generation emerges, Paul’s reign is tested in ways he never imagined.",
+      "trailer": "_3KLbCoq-5I",
+      "cast": [
+        "Timothee Chalamet",
+        "Zendaya",
+        "Rebecca Ferguson",
+        "Robert Pattinson",
+        "Florence Pugh",
+        "Jason Momoa",
+        "Anya Taylor Joy",
+        "Javier Bardem"
+      ],
+      "crew": [],
+      "detailsUpdatedAt": "2026-12-18T06:18:21.855Z"
+    },
+    "makkal-kaavalan": {
+      "slug": "makkal-kaavalan",
+      "contentId": 235146,
+      "title": "Makkal Kaavalan",
+      "rating": "UA16+",
+      "duration": 147,
+      "genres": [
+        "Action",
+        "Drama",
+        "Thriller"
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "releaseDate": "2026-12-04",
+      "bookingStatus": null,
+      "poster": "/assets/posters/makkal-kaavalan.jpg",
+      "posterRemote": "https://b.zmtcdn.com/data/edition_assets/17960450953670414.jpg",
+      "detailUrl": "https://ticketnew.com/movies/makkal-kaavalan-movie-detail-235146",
+      "synopsis": "An honest man seeking a dignified life is cornered by a corrupt system. Forced to choose between surrender and resistance, his fight to survive turns him into an unintended protector of the people.\n\nAccessibility through Audio Description (AD) & Closed Captions (CC) is available for this movie on the 'CineDubs' app.",
+      "trailer": "dd8HECibD_E",
+      "cast": [
+        "K. Manikandan",
+        "Divya Sripada",
+        "Sabumon Abdusamad",
+        "Jensan Diwakar",
+        "Vagai Chandrasekhar",
+        "Unnimaya Prasad",
+        "R. K. Vijaimurugan",
+        "Lallu"
+      ],
+      "crew": [],
+      "detailsUpdatedAt": "2026-12-18T06:18:22.857Z"
+    },
+    "arivu": {
+      "slug": "arivu",
+      "contentId": 240263,
+      "title": "Arivu",
+      "rating": "UA13+",
+      "duration": 132,
+      "genres": [
+        "Drama"
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "releaseDate": "2026-12-11",
+      "bookingStatus": null,
+      "poster": "/assets/posters/arivu.jpg",
+      "posterRemote": "https://b.zmtcdn.com/data/edition_assets/17965672006308818.jpg",
+      "detailUrl": "https://ticketnew.com/movies/arivu-movie-detail-240263",
+      "synopsis": "Armed with chalk, courage, and quiet conviction, a dedicated teacher takes on centuries of systemic silence fighting to bring literacy, voice, and self-reliance to Adivasi women long shut out of school.\n\nAccessibility through Audio Description (AD) & Closed Captions (CC) is available for this movie on the 'CineDubs' app.\n",
+      "trailer": "v9Tg2zkl8co",
+      "cast": [
+        "Vijay Kumar",
+        "Kayal Anandhi",
+        "Ismath Banu",
+        "Deepa Shankar",
+        "Singampuli",
+        "Theni murugan",
+        "I M Vijayan",
+        "Joshika Maya"
+      ],
+      "crew": [],
+      "detailsUpdatedAt": "2026-12-18T06:18:23.822Z"
+    },
+    "mr-bhaarath": {
+      "slug": "mr-bhaarath",
+      "contentId": 229748,
+      "title": "Mr. Bhaarath",
+      "rating": "U",
+      "duration": 133,
+      "genres": [
+        "Romance",
+        "Comedy"
+      ],
+      "languages": [
+        "Tamil"
+      ],
+      "releaseDate": "2026-12-11",
+      "bookingStatus": null,
+      "poster": "/assets/posters/mr-bhaarath.jpg",
+      "posterRemote": "https://b.zmtcdn.com/data/edition_assets/17906170954748751.jpg",
+      "detailUrl": "https://ticketnew.com/movies/mr-bhaarath-movie-detail-229748",
+      "synopsis": "Love seems impossible for a simple young man who can't even recognise when someone has feelings for him. As life nudges him towards romance, his innocent mistakes lead to a charming and funny journey.",
+      "trailer": "uSRZDWV4uHI",
+      "cast": [
+        "Bhaarath Balraj",
+        "Samyuktha Viswanathan",
+        "Bala Saravanan",
+        "Nidhi Pradeep",
+        "Adithya Kathir",
+        "Sibi Chakravarthy",
+        "R. Sundarrajan",
+        "Niranjan"
+      ],
+      "crew": [],
+      "detailsUpdatedAt": "2026-12-18T06:18:24.798Z"
+    }
+  },
   "movies": [
     {
       "title": "Avengers: Doomsday",
-      "rating": "UA13+",
-      "language": "English",
-      "format": "3D",
-      "showtimes": [
-        {
-          "time": "9:35 AM",
-          "audi": "AUDI 1"
-        },
-        {
-          "time": "4:45 PM",
-          "audi": "AUDI 1"
-        },
-        {
-          "time": "8:20 PM",
-          "audi": "AUDI 1"
-        },
-        {
-          "time": "11:45 PM",
-          "audi": "AUDI 2"
-        }
-      ],
-      "poster": "/assets/posters/avengers-doomsday.jpg",
-      "posterUpdatedAt": "2026-12-17T18:47:37.267Z",
-      "bookingUrl": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507"
-    },
-    {
-      "title": "Avengers: Doomsday",
+      "contentId": 176735,
+      "slug": "avengers-doomsday",
       "rating": "UA13+",
       "language": "Tamil",
       "format": "3D",
       "showtimes": [
         {
-          "time": "10:00 AM",
-          "audi": "AUDI 4"
-        },
-        {
           "time": "1:10 PM",
-          "audi": "AUDI 1"
-        },
-        {
-          "time": "4:30 PM",
-          "audi": "AUDI 4"
-        },
-        {
-          "time": "8:00 PM",
-          "audi": "AUDI 4"
-        },
-        {
-          "time": "11:55 PM",
-          "audi": "AUDI 1"
+          "startsAt": "2026-12-18T07:40:00.000Z",
+          "audi": "AUDI 1",
+          "status": "filling",
+          "seatsAvailable": 100,
+          "seatsTotal": 532,
+          "prices": [
+            180
+          ],
+          "classes": [
+            {
+              "label": "LOUNGE",
+              "price": 180,
+              "available": 2,
+              "total": 16
+            },
+            {
+              "label": "ELITE",
+              "price": 180,
+              "available": 0,
+              "total": 207
+            },
+            {
+              "label": "ECONOMY",
+              "price": 180,
+              "available": 67,
+              "total": 67
+            }
+          ],
+          "subtitle": null,
+          "bookingUrl": "https://ticketnew.com/movies/seat-layout/chjp5dfqh1?encsessionid=1037507-35478__1797579600__12__12884-obep4e-chjp5dfqh1&fromdate=2026-12-18&freeseating=false&fromsessions=true&type=CINEMAS"
         }
       ],
       "poster": "/assets/posters/avengers-doomsday.jpg",
-      "posterUpdatedAt": "2026-12-17T18:47:37.304Z",
+      "bookingUrl": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507"
+    },
+    {
+      "title": "Avengers: Doomsday",
+      "contentId": 176735,
+      "slug": "avengers-doomsday",
+      "rating": "UA13+",
+      "language": "Tamil",
+      "format": "2D",
+      "showtimes": [
+        {
+          "time": "4:30 PM",
+          "startsAt": "2026-12-18T11:00:00.000Z",
+          "audi": "AUDI 4",
+          "status": "available",
+          "seatsAvailable": 40,
+          "seatsTotal": 96,
+          "prices": [
+            180
+          ],
+          "classes": [
+            {
+              "label": "LOUNGE",
+              "price": 180,
+              "available": 40,
+              "total": 96
+            }
+          ],
+          "subtitle": null,
+          "bookingUrl": "https://ticketnew.com/movies/seat-layout/chjp5dfqh1?encsessionid=1037507-35477__1797591600__15__12969-ob8u0r-chjp5dfqh1&fromdate=2026-12-18&freeseating=false&fromsessions=true&type=CINEMAS"
+        },
+        {
+          "time": "8:00 PM",
+          "startsAt": "2026-12-18T14:30:00.000Z",
+          "audi": "AUDI 4",
+          "status": "filling",
+          "seatsAvailable": 38,
+          "seatsTotal": 96,
+          "prices": [
+            180
+          ],
+          "classes": [
+            {
+              "label": "LOUNGE",
+              "price": 180,
+              "available": 38,
+              "total": 96
+            }
+          ],
+          "subtitle": null,
+          "bookingUrl": "https://ticketnew.com/movies/seat-layout/chjp5dfqh1?encsessionid=1037507-35477__1797604200__15__12970-ob8u0r-chjp5dfqh1&fromdate=2026-12-18&freeseating=false&fromsessions=true&type=CINEMAS"
+        },
+        {
+          "time": "11:55 PM",
+          "startsAt": "2026-12-18T18:25:00.000Z",
+          "audi": "AUDI 1",
+          "status": "filling",
+          "seatsAvailable": 103,
+          "seatsTotal": 532,
+          "prices": [
+            180
+          ],
+          "classes": [
+            {
+              "label": "LOUNGE",
+              "price": 180,
+              "available": 4,
+              "total": 16
+            },
+            {
+              "label": "ELITE",
+              "price": 180,
+              "available": 0,
+              "total": 207
+            },
+            {
+              "label": "ECONOMY",
+              "price": 180,
+              "available": 65,
+              "total": 67
+            }
+          ],
+          "subtitle": null,
+          "bookingUrl": "https://ticketnew.com/movies/seat-layout/chjp5dfqh1?encsessionid=1037507-35477__1797618300__12__12887-ob8u0r-chjp5dfqh1&fromdate=2026-12-18&freeseating=false&fromsessions=true&type=CINEMAS"
+        }
+      ],
+      "poster": "/assets/posters/avengers-doomsday.jpg",
+      "bookingUrl": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507"
+    },
+    {
+      "title": "Avengers: Doomsday",
+      "contentId": 176735,
+      "slug": "avengers-doomsday",
+      "rating": "UA13+",
+      "language": "English",
+      "format": "2D",
+      "showtimes": [
+        {
+          "time": "4:45 PM",
+          "startsAt": "2026-12-18T11:15:00.000Z",
+          "audi": "AUDI 1",
+          "status": "filling",
+          "seatsAvailable": 122,
+          "seatsTotal": 532,
+          "prices": [
+            180
+          ],
+          "classes": [
+            {
+              "label": "LOUNGE",
+              "price": 180,
+              "available": 8,
+              "total": 16
+            },
+            {
+              "label": "ELITE",
+              "price": 180,
+              "available": 18,
+              "total": 207
+            },
+            {
+              "label": "ECONOMY",
+              "price": 180,
+              "available": 67,
+              "total": 67
+            }
+          ],
+          "subtitle": null,
+          "bookingUrl": "https://ticketnew.com/movies/seat-layout/mm5dpqtqjz?encsessionid=1037507-35475__1797592500__12__12885-ob66kn-mm5dpqtqjz&fromdate=2026-12-18&freeseating=false&fromsessions=true&type=CINEMAS"
+        },
+        {
+          "time": "11:45 PM",
+          "startsAt": "2026-12-18T18:15:00.000Z",
+          "audi": "AUDI 2",
+          "status": "available",
+          "seatsAvailable": 183,
+          "seatsTotal": 254,
+          "prices": [
+            180
+          ],
+          "classes": [
+            {
+              "label": "ELITE",
+              "price": 180,
+              "available": 183,
+              "total": 254
+            }
+          ],
+          "subtitle": null,
+          "bookingUrl": "https://ticketnew.com/movies/seat-layout/mm5dpqtqjz?encsessionid=1037507-35475__1797617700__13__12973-ob66kn-mm5dpqtqjz&fromdate=2026-12-18&freeseating=false&fromsessions=true&type=CINEMAS"
+        }
+      ],
+      "poster": "/assets/posters/avengers-doomsday.jpg",
+      "bookingUrl": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507"
+    },
+    {
+      "title": "Avengers: Doomsday",
+      "contentId": 176735,
+      "slug": "avengers-doomsday",
+      "rating": "UA13+",
+      "language": "English",
+      "format": "3D",
+      "showtimes": [
+        {
+          "time": "8:20 PM",
+          "startsAt": "2026-12-18T14:50:00.000Z",
+          "audi": "AUDI 1",
+          "status": "filling",
+          "seatsAvailable": 58,
+          "seatsTotal": 532,
+          "prices": [
+            180
+          ],
+          "classes": [
+            {
+              "label": "LOUNGE",
+              "price": 180,
+              "available": 0,
+              "total": 16
+            },
+            {
+              "label": "ELITE",
+              "price": 180,
+              "available": 0,
+              "total": 207
+            },
+            {
+              "label": "ECONOMY",
+              "price": 180,
+              "available": 58,
+              "total": 67
+            }
+          ],
+          "subtitle": "ENG",
+          "bookingUrl": "https://ticketnew.com/movies/seat-layout/mm5dpqtqjz?encsessionid=1037507-35476__1797605400__12__12886-obbyle-mm5dpqtqjz&fromdate=2026-12-18&freeseating=false&fromsessions=true&type=CINEMAS"
+        }
+      ],
+      "poster": "/assets/posters/avengers-doomsday.jpg",
       "bookingUrl": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507"
     },
     {
       "title": "Love Bite",
+      "contentId": 222683,
+      "slug": "love-bite",
       "rating": "UA16+",
       "language": "Tamil",
       "format": "2D",
       "showtimes": [
         {
-          "time": "9:55 AM",
-          "audi": "AUDI 2"
-        },
-        {
           "time": "1:30 PM",
-          "audi": "AUDI 2"
+          "startsAt": "2026-12-18T08:00:00.000Z",
+          "audi": "AUDI 2",
+          "status": "filling",
+          "seatsAvailable": 101,
+          "seatsTotal": 254,
+          "prices": [
+            130
+          ],
+          "classes": [
+            {
+              "label": "ELITE",
+              "price": 130,
+              "available": 101,
+              "total": 254
+            }
+          ],
+          "subtitle": "ENG",
+          "bookingUrl": "https://ticketnew.com/movies/seat-layout/yvn1iz1msc4?encsessionid=1037507-35671__1797580800__13__12956-obfht2-yvn1iz1msc4&fromdate=2026-12-18&freeseating=false&fromsessions=true&type=CINEMAS"
         },
         {
           "time": "5:00 PM",
-          "audi": "AUDI 2"
+          "startsAt": "2026-12-18T11:30:00.000Z",
+          "audi": "AUDI 2",
+          "status": "filling",
+          "seatsAvailable": 101,
+          "seatsTotal": 254,
+          "prices": [
+            130
+          ],
+          "classes": [
+            {
+              "label": "ELITE",
+              "price": 130,
+              "available": 101,
+              "total": 254
+            }
+          ],
+          "subtitle": "ENG",
+          "bookingUrl": "https://ticketnew.com/movies/seat-layout/yvn1iz1msc4?encsessionid=1037507-35671__1797593400__13__12957-obfht2-yvn1iz1msc4&fromdate=2026-12-18&freeseating=false&fromsessions=true&type=CINEMAS"
         },
         {
           "time": "8:30 PM",
-          "audi": "AUDI 2"
+          "startsAt": "2026-12-18T15:00:00.000Z",
+          "audi": "AUDI 2",
+          "status": "filling",
+          "seatsAvailable": 100,
+          "seatsTotal": 254,
+          "prices": [
+            130
+          ],
+          "classes": [
+            {
+              "label": "ELITE",
+              "price": 130,
+              "available": 100,
+              "total": 254
+            }
+          ],
+          "subtitle": "ENG",
+          "bookingUrl": "https://ticketnew.com/movies/seat-layout/yvn1iz1msc4?encsessionid=1037507-35671__1797606000__13__12958-obfht2-yvn1iz1msc4&fromdate=2026-12-18&freeseating=false&fromsessions=true&type=CINEMAS"
         },
         {
           "time": "11:30 PM",
-          "audi": "AUDI 4"
+          "startsAt": "2026-12-18T18:00:00.000Z",
+          "audi": "AUDI 4",
+          "status": "available",
+          "seatsAvailable": 56,
+          "seatsTotal": 96,
+          "prices": [
+            180
+          ],
+          "classes": [
+            {
+              "label": "LOUNGE",
+              "price": 180,
+              "available": 56,
+              "total": 96
+            }
+          ],
+          "subtitle": "ENG",
+          "bookingUrl": "https://ticketnew.com/movies/seat-layout/yvn1iz1msc4?encsessionid=1037507-35671__1797616800__15__12971-obfht2-yvn1iz1msc4&fromdate=2026-12-18&freeseating=false&fromsessions=true&type=CINEMAS"
         }
       ],
       "poster": "/assets/posters/love-bite.jpg",
-      "posterUpdatedAt": "2026-12-17T18:47:38.508Z",
       "bookingUrl": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507"
     },
     {
       "title": "Dune: Part Three",
+      "contentId": 207332,
+      "slug": "dune-part-three",
       "rating": "UA16+",
       "language": "English",
       "format": "2D",
       "showtimes": [
         {
-          "time": "9:20 AM",
-          "audi": "AUDI 3"
-        },
-        {
           "time": "4:20 PM",
-          "audi": "AUDI 3"
+          "startsAt": "2026-12-18T10:50:00.000Z",
+          "audi": "AUDI 3",
+          "status": "available",
+          "seatsAvailable": 97,
+          "seatsTotal": 140,
+          "prices": [
+            130
+          ],
+          "classes": [
+            {
+              "label": "ELITE",
+              "price": 130,
+              "available": 97,
+              "total": 140
+            }
+          ],
+          "subtitle": "ENG",
+          "bookingUrl": "https://ticketnew.com/movies/seat-layout/6qgsw71c3s?encsessionid=1037507-35483__1797591000__14__12961-ob673r-6qgsw71c3s&fromdate=2026-12-18&freeseating=false&fromsessions=true&type=CINEMAS"
         },
         {
           "time": "11:20 PM",
-          "audi": "AUDI 3"
+          "startsAt": "2026-12-18T17:50:00.000Z",
+          "audi": "AUDI 3",
+          "status": "available",
+          "seatsAvailable": 114,
+          "seatsTotal": 140,
+          "prices": [
+            130
+          ],
+          "classes": [
+            {
+              "label": "ELITE",
+              "price": 130,
+              "available": 114,
+              "total": 140
+            }
+          ],
+          "subtitle": "ENG",
+          "bookingUrl": "https://ticketnew.com/movies/seat-layout/6qgsw71c3s?encsessionid=1037507-35483__1797616200__14__12962-ob673r-6qgsw71c3s&fromdate=2026-12-18&freeseating=false&fromsessions=true&type=CINEMAS"
         }
       ],
       "poster": "/assets/posters/dune-part-three.jpg",
-      "posterUpdatedAt": "2026-12-17T18:47:39.729Z",
       "bookingUrl": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507"
     },
     {
       "title": "Makkal Kaavalan",
+      "contentId": 235146,
+      "slug": "makkal-kaavalan",
       "rating": "UA16+",
       "language": "Tamil",
       "format": "2D",
       "showtimes": [
         {
           "time": "8:15 PM",
-          "audi": "AUDI 3"
+          "startsAt": "2026-12-18T14:45:00.000Z",
+          "audi": "AUDI 3",
+          "status": "available",
+          "seatsAvailable": 108,
+          "seatsTotal": 140,
+          "prices": [
+            130
+          ],
+          "classes": [
+            {
+              "label": "ELITE",
+              "price": 130,
+              "available": 108,
+              "total": 140
+            }
+          ],
+          "subtitle": "ENG",
+          "bookingUrl": "https://ticketnew.com/movies/seat-layout/8xkwre26r3t?encsessionid=1037507-35584__1797605100__14__12960-obfb16-8xkwre26r3t&fromdate=2026-12-18&freeseating=false&fromsessions=true&type=CINEMAS"
         }
       ],
       "poster": "/assets/posters/makkal-kaavalan.jpg",
-      "posterUpdatedAt": "2026-12-17T18:47:39.785Z",
       "bookingUrl": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507"
     },
     {
       "title": "Arivu",
+      "contentId": 240263,
+      "slug": "arivu",
       "rating": "UA13+",
       "language": "Tamil",
       "format": "2D",
       "showtimes": [
         {
           "time": "12:50 PM",
-          "audi": "AUDI 3"
+          "startsAt": "2026-12-18T07:20:00.000Z",
+          "audi": "AUDI 3",
+          "status": "available",
+          "seatsAvailable": 120,
+          "seatsTotal": 140,
+          "prices": [
+            130
+          ],
+          "classes": [
+            {
+              "label": "ELITE",
+              "price": 130,
+              "available": 120,
+              "total": 140
+            }
+          ],
+          "subtitle": "ENG",
+          "bookingUrl": "https://ticketnew.com/movies/seat-layout/ymgo6ryx0v2?encsessionid=1037507-35602__1797578400__14__12963-obfhr5-ymgo6ryx0v2&fromdate=2026-12-18&freeseating=false&fromsessions=true&type=CINEMAS"
         }
       ],
       "poster": "/assets/posters/arivu.jpg",
-      "posterUpdatedAt": "2026-12-17T18:47:39.821Z",
       "bookingUrl": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507"
     },
     {
       "title": "Mr. Bhaarath",
+      "contentId": 229748,
+      "slug": "mr-bhaarath",
       "rating": "U",
       "language": "Tamil",
       "format": "2D",
       "showtimes": [
         {
           "time": "1:30 PM",
-          "audi": "AUDI 4"
+          "startsAt": "2026-12-18T08:00:00.000Z",
+          "audi": "AUDI 4",
+          "status": "available",
+          "seatsAvailable": 74,
+          "seatsTotal": 96,
+          "prices": [
+            180
+          ],
+          "classes": [
+            {
+              "label": "LOUNGE",
+              "price": 180,
+              "available": 74,
+              "total": 96
+            }
+          ],
+          "subtitle": "ENG",
+          "bookingUrl": "https://ticketnew.com/movies/seat-layout/53woj7roc4b?encsessionid=1037507-35608__1797580800__15__12968-obbswa-53woj7roc4b&fromdate=2026-12-18&freeseating=false&fromsessions=true&type=CINEMAS"
         }
       ],
       "poster": "/assets/posters/mr-bhaarath.jpg",
-      "posterUpdatedAt": "2026-12-17T18:47:39.894Z",
       "bookingUrl": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507"
     }
   ]

@@ -351,6 +351,96 @@ body:not(.is-loading) .intro{opacity:0;visibility:hidden}
 .fab{position:fixed;right:18px;bottom:18px;z-index:40;width:56px;height:56px;border-radius:50%;display:none;place-items:center;font-size:24px;background:linear-gradient(135deg,var(--gold-2),var(--gold));box-shadow:0 12px 30px -8px rgba(214,168,79,.7);transform:scale(0);transition:transform .5s var(--ease)}
 .fab.show{transform:scale(1)}
 
+
+/* ===== Date strip ===== */
+.date-strip{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;padding:2px 2px 6px;margin-bottom:18px}
+.date-strip::-webkit-scrollbar{display:none}
+.date-strip button{flex:none;min-width:98px;display:flex;flex-direction:column;align-items:flex-start;gap:1px;padding:11px 16px;border-radius:16px;border:1px solid var(--line-2);background:rgba(255,255,255,.025);text-align:left;font-family:var(--font-ui);transition:border-color .3s,background .3s,transform .35s var(--ease)}
+.date-strip button:hover{border-color:rgba(214,168,79,.4);transform:translateY(-2px)}
+.date-strip b{font-size:15px;font-weight:600;color:#fff}
+.date-strip span{font-size:12px;color:var(--muted)}
+.date-strip small{font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin-top:4px}
+.date-strip button[aria-selected="true"]{background:linear-gradient(135deg,rgba(243,208,138,.95),rgba(214,168,79,.9));border-color:transparent;box-shadow:0 10px 30px -12px rgba(214,168,79,.7)}
+.date-strip button[aria-selected="true"] b,.date-strip button[aria-selected="true"] span,.date-strip button[aria-selected="true"] small{color:#0a0805}
+
+/* ===== Seat status ===== */
+.st{display:inline-flex;align-items:center;gap:6px;font-family:var(--font-ui);font-size:11.5px;color:#d8d1c3}
+.st::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor;box-shadow:0 0 8px currentColor}
+.st.st-green::before{color:#46e38a}.st.st-amber::before{color:#f5b942}.st.st-red::before{color:#ff5a5f}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin:-12px 0 24px;font-family:var(--font-ui);font-size:11.5px;color:var(--muted)}
+.time{padding-right:14px}
+.time.st-green::after,.time.st-amber::after,.time.st-red::after{content:"";position:absolute;top:8px;right:6px;width:5px;height:5px;border-radius:50%}
+.time.st-green::after{background:#46e38a}.time.st-amber::after{background:#f5b942}.time.st-red::after{background:#ff5a5f;box-shadow:0 0 6px #ff5a5f}
+.tl-show.st-red{border-color:rgba(255,90,95,.6)}.tl-show.st-amber{border-color:rgba(245,185,66,.6)}
+.stale-note{margin-top:10px;padding:8px 12px;border-radius:10px;border:1px solid rgba(245,185,66,.4);background:rgba(245,185,66,.08);color:#f3d9a4;font-size:13px}
+.stale-note a{color:var(--gold-2);text-decoration:underline}
+
+/* ===== Cards: extras ===== */
+.badge.new{background:rgba(159,216,255,.15);border-color:rgba(159,216,255,.4);color:#cfeaff}
+.poster-title small{display:block;margin-top:6px;font-family:var(--font-ui);font-size:11.5px;letter-spacing:.04em;color:#cfc8bb;text-shadow:none}
+.more-link{margin-top:auto;padding-top:4px;font-family:var(--font-ui);font-size:12.5px;color:var(--gold-2);letter-spacing:.02em}
+.more-link:hover{text-decoration:underline}
+
+/* ===== Show rows (dialog + film page) ===== */
+.show-row{display:grid;grid-template-columns:92px 1fr auto;align-items:center;gap:14px;padding:12px 0;border-top:1px solid var(--line-2)}
+.lang-block>span+.show-row{border-top:0}
+.show-row.past{opacity:.4}
+.sr-time b{display:block;white-space:nowrap;font-family:var(--font-ui);font-size:17px;font-weight:600;font-variant-numeric:tabular-nums}
+.sr-time span{font-family:var(--font-ui);font-size:11px;letter-spacing:.12em;color:var(--muted)}
+.sr-info{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px}
+.sr-info small{font-size:12px;color:var(--muted)}
+.sr-info .price{color:var(--gold-soft);font-weight:600}
+.sr-act{display:flex;align-items:center;gap:8px}
+.icon-btn{width:38px;height:38px;display:grid;place-items:center;border-radius:50%;border:1px solid var(--line);background:rgba(255,255,255,.03);transition:background .3s,border-color .3s}
+.icon-btn svg{width:18px;height:18px;fill:none;stroke:var(--gold-soft);stroke-width:1.6;stroke-linecap:round}
+.icon-btn:hover{background:rgba(214,168,79,.14);border-color:var(--gold)}
+.book-sm{padding:9px 16px;border-radius:999px;font-family:var(--font-ui);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#0a0805;background:linear-gradient(135deg,var(--gold-2),var(--gold));box-shadow:0 6px 18px -8px rgba(214,168,79,.7);transition:transform .3s var(--ease)}
+.book-sm:hover{transform:translateY(-1px)}
+.sr-done{font-family:var(--font-ui);font-size:11.5px;color:var(--muted)}
+
+/* ===== Dialog extras ===== */
+.modal-synopsis{margin:0;color:#cfc8bb;font-size:14.5px;line-height:1.6;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.modal-actions{display:flex;flex-wrap:wrap;gap:8px}
+.modal-actions .btn{padding:9px 16px;font-size:12px}
+.modal-day{font-family:var(--font-ui);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);padding-top:6px;border-top:1px solid var(--line-2)}
+.modal-day b{color:var(--gold-2);font-weight:600}
+.modal-body .lang-block{padding:10px 0 0;border-top:0}
+.trailer-modal{max-width:min(1100px,94vw)}
+.trailer-frame{position:relative;aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:#000;border:1px solid rgba(214,168,79,.3);box-shadow:0 40px 120px -20px rgba(0,0,0,.9)}
+.trailer-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+
+/* ===== Film page ===== */
+.film-page .nav .logo{width:210px;height:42px}
+.film-hero{position:relative;overflow:hidden;padding:calc(var(--nav-h) + 56px) 5% 64px}
+.film-backdrop{position:absolute;inset:-40px;background:center/cover no-repeat;filter:blur(40px) saturate(1.2) brightness(.35);transform:scale(1.1);z-index:0}
+.film-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--bg),rgba(6,6,6,.2) 60%,rgba(6,6,6,.6));z-index:0}
+.film-hero-inner{position:relative;z-index:1;max-width:1400px;margin:auto;display:grid;grid-template-columns:auto 1fr;gap:44px;align-items:end}
+.film-poster{width:min(300px,28vw);height:auto;aspect-ratio:2/3;object-fit:cover;border-radius:18px;box-shadow:0 40px 80px -20px rgba(0,0,0,.9),0 0 0 1px rgba(255,255,255,.1);animation:cardIn .9s var(--ease) both}
+.film-head{animation:cardIn .9s var(--ease) .1s both}
+.crumb{font-family:var(--font-ui);font-size:12.5px;letter-spacing:.06em;color:var(--gold)}
+.crumb:hover{text-decoration:underline}
+.film-head h1{font-family:var(--font-serif);font-size:clamp(40px,5.6vw,76px);line-height:1;font-weight:500;letter-spacing:-.03em;margin:14px 0 14px}
+.film-meta{font-family:var(--font-ui);font-size:14px;color:#d6cfc2;letter-spacing:.03em}
+.film-langs{display:flex;gap:6px;margin-top:12px}
+.film-synopsis{max-width:680px;color:#cfc8bb;font-size:16.5px;line-height:1.7;margin:18px 0 0}
+.film-shows{border:1px solid var(--line);border-radius:var(--radius);background:var(--glass);backdrop-filter:blur(14px);padding:6px 22px 10px}
+.film-shows .lang-block{padding:14px 0 4px}
+.film-shows .lang-block+.lang-block{border-top:1px solid var(--line)}
+.film-shows .empty{border:0;background:none}
+.fineprint{margin-top:14px;font-size:12.5px;color:var(--muted)}
+.cast{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px}
+.cast li{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:14px;border:1px solid var(--line-2);background:var(--card);font-weight:500}
+.cast li span{width:40px;height:40px;flex:none;display:grid;place-items:center;border-radius:50%;font-family:var(--font-ui);font-size:13px;font-weight:600;color:#0a0805;background:linear-gradient(135deg,var(--gold-2),var(--gold))}
+.crew{margin-top:14px;color:var(--muted);font-size:14px}
+@media (max-width:760px){
+  .film-hero-inner{grid-template-columns:1fr;gap:24px}
+  .film-poster{width:180px}
+  .film-shows{padding:4px 14px 8px}
+  .show-row{grid-template-columns:auto 1fr auto;gap:12px}
+  .sr-info small:not(.price){display:none}
+  .film-page .nav .logo{width:150px}
+}
+
 /* ===== Responsive ===== */
 @media (max-width:1180px){
   .links a{padding:8px 10px}
@@ -417,3 +507,4 @@ body:not(.is-loading) .intro{opacity:0;visibility:hidden}
   .reveal{opacity:1;transform:none;filter:none}
   .grain{display:none}
 }
+.modal-body .sr-info small{font-family:var(--font-body);font-size:12px;letter-spacing:0;text-transform:none}
