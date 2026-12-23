@@ -2,54 +2,12 @@
   "source": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507",
   "theatre": "Varadaraja Cinemas 4K RGB Laser Dolby Atmos, Chennai",
   "address": "190/2B, 1st Main Rd, Jothi Nagar, Chitlapakkam, Chennai, Tamil Nadu 600064, India",
-  "fetchedAt": "2026-12-23T07:33:41.595Z",
+  "fetchedAt": "2026-12-23T15:26:26.513Z",
   "dataDate": "2026-12-23",
   "refreshIntervalMinutes": 30,
   "nowShowingRefreshHours": 8,
-  "nowShowingRefreshedAt": "2026-12-23T07:33:41.594Z",
+  "nowShowingRefreshedAt": "2026-12-23T15:26:26.513Z",
   "movies": [
-    {
-      "title": "Avengers: Doomsday",
-      "rating": "UA13+",
-      "language": "English",
-      "format": "2D",
-      "showtimes": [
-        {
-          "time": "2:30 PM",
-          "audi": "AUDI 4"
-        },
-        {
-          "time": "7:00 PM",
-          "audi": "AUDI 4"
-        }
-      ],
-      "poster": "/assets/posters/avengers-doomsday.jpg",
-      "posterUpdatedAt": "2026-12-21T08:24:23.066Z",
-      "bookingUrl": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507"
-    },
-    {
-      "title": "Avengers: Doomsday",
-      "rating": "UA13+",
-      "language": "Tamil",
-      "format": "3D",
-      "showtimes": [
-        {
-          "time": "3:00 PM",
-          "audi": "AUDI 1"
-        },
-        {
-          "time": "6:30 PM",
-          "audi": "AUDI 1"
-        },
-        {
-          "time": "10:50 PM",
-          "audi": "AUDI 2"
-        }
-      ],
-      "poster": "/assets/posters/placeholder.svg",
-      "posterUpdatedAt": null,
-      "bookingUrl": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507"
-    },
     {
       "title": "Love Bite",
       "rating": "UA16+",
@@ -57,16 +15,8 @@
       "format": "2D",
       "showtimes": [
         {
-          "time": "3:30 PM",
-          "audi": "AUDI 2"
-        },
-        {
-          "time": "3:50 PM",
-          "audi": "AUDI 3"
-        },
-        {
-          "time": "7:30 PM",
-          "audi": "AUDI 2"
+          "time": "10:30 PM",
+          "audi": "AUDI 4"
         },
         {
           "time": "11:10 PM",
@@ -74,18 +24,18 @@
         }
       ],
       "poster": "/assets/posters/love-bite.jpg",
-      "posterUpdatedAt": "2026-12-23T01:00:51.015Z",
+      "posterUpdatedAt": "2026-12-23T15:26:24.130Z",
       "bookingUrl": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507"
     },
     {
-      "title": "Dune: Part Three",
-      "rating": "UA16+",
-      "language": "English",
+      "title": "Avengers: Doomsday",
+      "rating": "UA13+",
+      "language": "Tamil",
       "format": "2D",
       "showtimes": [
         {
-          "time": "7:10 PM",
-          "audi": "AUDI 3"
+          "time": "10:50 PM",
+          "audi": "AUDI 2"
         }
       ],
       "poster": "/assets/posters/placeholder.svg",
@@ -104,7 +54,7 @@
         }
       ],
       "poster": "/assets/posters/mr-bhaarath.jpg",
-      "posterUpdatedAt": "2026-12-23T01:00:51.942Z",
+      "posterUpdatedAt": "2026-12-23T15:26:26.513Z",
       "bookingUrl": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507"
     }
   ]
