@@ -2,45 +2,18 @@
   "source": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507",
   "theatre": "Varadaraja Cinemas 4K RGB Laser Dolby Atmos, Chennai",
   "address": "190/2B, 1st Main Rd, Jothi Nagar, Chitlapakkam, Chennai, Tamil Nadu 600064, India",
-  "fetchedAt": "2026-12-26T06:55:38.481Z",
+  "fetchedAt": "2026-12-26T13:55:47.665Z",
   "dataDate": "2026-12-26",
   "refreshIntervalMinutes": 30,
   "nowShowingRefreshHours": 8,
   "nowShowingRefreshedAt": "2026-12-26T06:55:38.481Z",
   "movies": [
     {
-      "title": "Irandu Vaanam",
-      "rating": "UA13+",
-      "language": "Tamil",
-      "format": "2D",
-      "showtimes": [
-        {
-          "time": "12:30 PM",
-          "audi": "AUDI 1"
-        },
-        {
-          "time": "3:40 PM",
-          "audi": "AUDI 4"
-        },
-        {
-          "time": "11:10 PM",
-          "audi": "AUDI 1"
-        }
-      ],
-      "poster": "/assets/posters/irandu-vaanam.jpg",
-      "posterUpdatedAt": "2026-12-26T06:55:30.423Z",
-      "bookingUrl": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507"
-    },
-    {
       "title": "Love Bite",
       "rating": "UA16+",
       "language": "Tamil",
       "format": "2D",
       "showtimes": [
-        {
-          "time": "4:10 PM",
-          "audi": "AUDI 1"
-        },
         {
           "time": "7:40 PM",
           "audi": "AUDI 1"
@@ -61,10 +34,6 @@
       "format": "2D",
       "showtimes": [
         {
-          "time": "12:30 PM",
-          "audi": "AUDI 4"
-        },
-        {
           "time": "10:40 PM",
           "audi": "AUDI 4"
         }
@@ -74,56 +43,18 @@
       "bookingUrl": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507"
     },
     {
-      "title": "Avengers: Doomsday",
+      "title": "Irandu Vaanam",
       "rating": "UA13+",
       "language": "Tamil",
       "format": "2D",
       "showtimes": [
         {
-          "time": "1:30 PM",
-          "audi": "AUDI 2"
-        },
-        {
-          "time": "7:10 PM",
-          "audi": "AUDI 4"
+          "time": "11:10 PM",
+          "audi": "AUDI 1"
         }
       ],
-      "poster": "/assets/posters/placeholder.svg",
-      "posterUpdatedAt": null,
-      "bookingUrl": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507"
-    },
-    {
-      "title": "Thagappan",
-      "rating": "UA13+",
-      "language": "Tamil",
-      "format": "2D",
-      "showtimes": [
-        {
-          "time": "5:00 PM",
-          "audi": "AUDI 2"
-        },
-        {
-          "time": "8:20 PM",
-          "audi": "AUDI 2"
-        }
-      ],
-      "poster": "/assets/posters/thagappan.jpg",
-      "posterUpdatedAt": "2026-12-26T06:55:35.513Z",
-      "bookingUrl": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507"
-    },
-    {
-      "title": "King",
-      "rating": "UA16+",
-      "language": "Hindi",
-      "format": "2D",
-      "showtimes": [
-        {
-          "time": "6:45 PM",
-          "audi": "AUDI 3"
-        }
-      ],
-      "poster": "/assets/posters/king.jpg",
-      "posterUpdatedAt": "2026-12-26T06:55:36.702Z",
+      "poster": "/assets/posters/irandu-vaanam.jpg",
+      "posterUpdatedAt": "2026-12-26T06:55:30.423Z",
       "bookingUrl": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507"
     },
     {
@@ -142,18 +73,18 @@
       "bookingUrl": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507"
     },
     {
-      "title": "Reality",
-      "rating": "UA16+",
-      "language": "Telugu",
+      "title": "Thagappan",
+      "rating": "UA13+",
+      "language": "Tamil",
       "format": "2D",
       "showtimes": [
         {
-          "time": "3:10 PM",
-          "audi": "AUDI 3"
+          "time": "8:20 PM",
+          "audi": "AUDI 2"
         }
       ],
-      "poster": "/assets/posters/reality.jpg",
-      "posterUpdatedAt": "2026-12-26T06:55:38.481Z",
+      "poster": "/assets/posters/thagappan.jpg",
+      "posterUpdatedAt": "2026-12-26T06:55:35.513Z",
       "bookingUrl": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507"
     }
   ]
