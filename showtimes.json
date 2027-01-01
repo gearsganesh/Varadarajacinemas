@@ -2,11 +2,11 @@
   "source": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507",
   "theatre": "Varadaraja Cinemas 4K RGB Laser Dolby Atmos, Chennai",
   "address": "190/2B, 1st Main Rd, Jothi Nagar, Chitlapakkam, Chennai, Tamil Nadu 600064, India",
-  "fetchedAt": "2027-01-01T02:00:04.468Z",
+  "fetchedAt": "2027-01-01T09:34:33.649Z",
   "dataDate": "2027-01-01",
   "refreshIntervalMinutes": 30,
   "nowShowingRefreshHours": 8,
-  "nowShowingRefreshedAt": "2027-01-01T02:00:04.468Z",
+  "nowShowingRefreshedAt": "2027-01-01T09:34:33.649Z",
   "movies": [
     {
       "title": "Irandu Vaanam",
@@ -14,30 +14,6 @@
       "language": "Tamil",
       "format": "2D",
       "showtimes": [
-        {
-          "time": "8:10 AM",
-          "audi": "AUDI 2"
-        },
-        {
-          "time": "8:10 AM",
-          "audi": "AUDI 4"
-        },
-        {
-          "time": "8:30 AM",
-          "audi": "AUDI 1"
-        },
-        {
-          "time": "9:00 AM",
-          "audi": "AUDI 3"
-        },
-        {
-          "time": "11:50 AM",
-          "audi": "AUDI 2"
-        },
-        {
-          "time": "12:10 PM",
-          "audi": "AUDI 1"
-        },
         {
           "time": "3:50 PM",
           "audi": "AUDI 1"
@@ -79,7 +55,7 @@
         }
       ],
       "poster": "/assets/posters/jumanji-open-world.jpg",
-      "posterUpdatedAt": "2026-12-31T21:28:42.252Z",
+      "posterUpdatedAt": "2027-01-01T09:34:31.281Z",
       "bookingUrl": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507"
     },
     {
@@ -98,41 +74,7 @@
         }
       ],
       "poster": "/assets/posters/love-bite.jpg",
-      "posterUpdatedAt": "2026-12-31T21:28:42.298Z",
-      "bookingUrl": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507"
-    },
-    {
-      "title": "Manikanda",
-      "rating": "UA13+",
-      "language": "Tamil",
-      "format": "2D",
-      "showtimes": [
-        {
-          "time": "11:30 AM",
-          "audi": "AUDI 4"
-        },
-        {
-          "time": "7:20 PM",
-          "audi": "AUDI 4"
-        }
-      ],
-      "poster": "/assets/posters/manikanda.jpg",
-      "posterUpdatedAt": "2026-12-31T21:28:43.514Z",
-      "bookingUrl": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507"
-    },
-    {
-      "title": "Mysaa",
-      "rating": "UA16+",
-      "language": "Telugu",
-      "format": "2D",
-      "showtimes": [
-        {
-          "time": "12:50 PM",
-          "audi": "AUDI 3"
-        }
-      ],
-      "poster": "/assets/posters/mysaa.jpg",
-      "posterUpdatedAt": "2026-12-31T21:28:43.600Z",
+      "posterUpdatedAt": "2027-01-01T09:34:32.500Z",
       "bookingUrl": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507"
     },
     {
@@ -147,7 +89,7 @@
         }
       ],
       "poster": "/assets/posters/arjunan-per-paththu.jpg",
-      "posterUpdatedAt": "2026-12-31T21:28:44.560Z",
+      "posterUpdatedAt": "2027-01-01T09:34:33.626Z",
       "bookingUrl": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507"
     },
     {
@@ -163,6 +105,21 @@
       ],
       "poster": "/assets/posters/reality.jpg",
       "posterUpdatedAt": "2027-01-01T02:00:04.468Z",
+      "bookingUrl": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507"
+    },
+    {
+      "title": "Manikanda",
+      "rating": "UA13+",
+      "language": "Tamil",
+      "format": "2D",
+      "showtimes": [
+        {
+          "time": "7:20 PM",
+          "audi": "AUDI 4"
+        }
+      ],
+      "poster": "/assets/posters/manikanda.jpg",
+      "posterUpdatedAt": "2027-01-01T09:34:33.649Z",
       "bookingUrl": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507"
     }
   ]
