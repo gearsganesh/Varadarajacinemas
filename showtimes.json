@@ -2,7 +2,7 @@
   "source": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507",
   "theatre": "Varadaraja Cinemas 4K RGB Laser Dolby Atmos, Chennai",
   "address": "190/2B, 1st Main Rd, Jothi Nagar, Chitlapakkam, Chennai, Tamil Nadu 600064, India",
-  "fetchedAt": "2027-01-02T11:01:29.916Z",
+  "fetchedAt": "2027-01-02T17:29:20.476Z",
   "dataDate": "2027-01-02",
   "refreshIntervalMinutes": 30,
   "nowShowingRefreshHours": 8,
@@ -15,73 +15,12 @@
       "format": "2D",
       "showtimes": [
         {
-          "time": "7:00 PM",
-          "audi": "AUDI 2"
-        },
-        {
-          "time": "7:00 PM",
-          "audi": "AUDI 4"
-        },
-        {
-          "time": "7:30 PM",
-          "audi": "AUDI 1"
-        },
-        {
-          "time": "10:40 PM",
-          "audi": "AUDI 4"
-        },
-        {
           "time": "11:20 PM",
           "audi": "AUDI 1"
         }
       ],
       "poster": "/assets/posters/irandu-vaanam.jpg",
       "posterUpdatedAt": "2027-01-02T11:01:25.216Z",
-      "bookingUrl": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507"
-    },
-    {
-      "title": "Jumanji: Open World",
-      "rating": "UA16+",
-      "language": "Tamil",
-      "format": "3D",
-      "showtimes": [
-        {
-          "time": "7:40 PM",
-          "audi": "AUDI 3"
-        }
-      ],
-      "poster": "/assets/posters/jumanji-open-world.jpg",
-      "posterUpdatedAt": "2027-01-02T11:01:25.329Z",
-      "bookingUrl": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507"
-    },
-    {
-      "title": "Love Bite",
-      "rating": "UA16+",
-      "language": "Tamil",
-      "format": "2D",
-      "showtimes": [
-        {
-          "time": "10:50 PM",
-          "audi": "AUDI 2"
-        }
-      ],
-      "poster": "/assets/posters/love-bite.jpg",
-      "posterUpdatedAt": "2027-01-02T11:01:26.631Z",
-      "bookingUrl": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507"
-    },
-    {
-      "title": "Reality",
-      "rating": "UA16+",
-      "language": "Telugu",
-      "format": "2D",
-      "showtimes": [
-        {
-          "time": "10:30 PM",
-          "audi": "AUDI 3"
-        }
-      ],
-      "poster": "/assets/posters/reality.jpg",
-      "posterUpdatedAt": "2027-01-02T11:01:29.916Z",
       "bookingUrl": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507"
     }
   ]
