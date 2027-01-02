@@ -2,11 +2,11 @@
   "source": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507",
   "theatre": "Varadaraja Cinemas 4K RGB Laser Dolby Atmos, Chennai",
   "address": "190/2B, 1st Main Rd, Jothi Nagar, Chitlapakkam, Chennai, Tamil Nadu 600064, India",
-  "fetchedAt": "2027-01-02T03:35:33.628Z",
+  "fetchedAt": "2027-01-02T11:01:29.916Z",
   "dataDate": "2027-01-02",
   "refreshIntervalMinutes": 30,
   "nowShowingRefreshHours": 8,
-  "nowShowingRefreshedAt": "2027-01-01T23:08:55.366Z",
+  "nowShowingRefreshedAt": "2027-01-02T11:01:29.916Z",
   "movies": [
     {
       "title": "Irandu Vaanam",
@@ -15,24 +15,12 @@
       "format": "2D",
       "showtimes": [
         {
-          "time": "11:50 AM",
+          "time": "7:00 PM",
           "audi": "AUDI 2"
-        },
-        {
-          "time": "11:50 AM",
-          "audi": "AUDI 4"
-        },
-        {
-          "time": "12:10 PM",
-          "audi": "AUDI 1"
-        },
-        {
-          "time": "3:50 PM",
-          "audi": "AUDI 1"
         },
         {
           "time": "7:00 PM",
-          "audi": "AUDI 2"
+          "audi": "AUDI 4"
         },
         {
           "time": "7:30 PM",
@@ -48,7 +36,7 @@
         }
       ],
       "poster": "/assets/posters/irandu-vaanam.jpg",
-      "posterUpdatedAt": "2027-01-01T23:08:49.967Z",
+      "posterUpdatedAt": "2027-01-02T11:01:25.216Z",
       "bookingUrl": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507"
     },
     {
@@ -58,16 +46,12 @@
       "format": "3D",
       "showtimes": [
         {
-          "time": "4:30 PM",
-          "audi": "AUDI 3"
-        },
-        {
           "time": "7:40 PM",
           "audi": "AUDI 3"
         }
       ],
       "poster": "/assets/posters/jumanji-open-world.jpg",
-      "posterUpdatedAt": "2027-01-01T23:08:50.755Z",
+      "posterUpdatedAt": "2027-01-02T11:01:25.329Z",
       "bookingUrl": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507"
     },
     {
@@ -77,46 +61,12 @@
       "format": "2D",
       "showtimes": [
         {
-          "time": "3:30 PM",
-          "audi": "AUDI 2"
-        },
-        {
           "time": "10:50 PM",
           "audi": "AUDI 2"
         }
       ],
       "poster": "/assets/posters/love-bite.jpg",
-      "posterUpdatedAt": "2027-01-01T23:08:50.902Z",
-      "bookingUrl": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507"
-    },
-    {
-      "title": "Mysaa",
-      "rating": "UA16+",
-      "language": "Telugu",
-      "format": "2D",
-      "showtimes": [
-        {
-          "time": "12:50 PM",
-          "audi": "AUDI 3"
-        }
-      ],
-      "poster": "/assets/posters/mysaa.jpg",
-      "posterUpdatedAt": "2027-01-01T23:08:51.970Z",
-      "bookingUrl": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507"
-    },
-    {
-      "title": "Arjunan Per Paththu",
-      "rating": "UA7+",
-      "language": "Tamil",
-      "format": "2D",
-      "showtimes": [
-        {
-          "time": "3:40 PM",
-          "audi": "AUDI 4"
-        }
-      ],
-      "poster": "/assets/posters/arjunan-per-paththu.jpg",
-      "posterUpdatedAt": "2027-01-01T23:08:53.371Z",
+      "posterUpdatedAt": "2027-01-02T11:01:26.631Z",
       "bookingUrl": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507"
     },
     {
@@ -131,7 +81,7 @@
         }
       ],
       "poster": "/assets/posters/reality.jpg",
-      "posterUpdatedAt": "2027-01-01T23:08:55.366Z",
+      "posterUpdatedAt": "2027-01-02T11:01:29.916Z",
       "bookingUrl": "https://ticketnew.com/movies/chennai/varadaraja-cinemas-4k-rgb-laser-dolby-atmos-chennai-c/1037507"
     }
   ]
